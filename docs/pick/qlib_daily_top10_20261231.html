@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qlib 选股日报 2026-12-31</title>
+<style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --code-bg: #f1f5f9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --card: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --code-bg: #1e293b;
+  }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 14px 48px;
+}
+.article {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.date-tag {
+  color: var(--muted);
+  font-size: 13px;
+}
+h1 { font-size: 22px; line-height: 1.35; margin: 4px 0 14px; letter-spacing: -0.01em; }
+h2 { font-size: 18px; line-height: 1.4; margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+h3 { font-size: 16px; line-height: 1.4; margin: 16px 0 8px; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 5px 0; }
+blockquote {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--code-bg);
+  border-radius: 0 8px 8px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+code {
+  background: var(--code-bg);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 420px;
+}
+th, td {
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th {
+  background: var(--code-bg);
+  font-weight: 600;
+  white-space: nowrap;
+}
+tr:last-child td { border-bottom: none; }
+hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+.footer-note {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+.tab-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.tab-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+.card-list { display: flex; flex-direction: column; gap: 10px; }
+.item-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.item-title { font-size: 16px; font-weight: 600; margin: 4px 0 4px; }
+.item-snippet { font-size: 13px; color: var(--muted); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="../index.html">← 全部报告</a>
+  <span class="date-tag">收盘选股 · 2026-12-31</span>
+</header>
+<main class="container">
+  <article class="article">
+    <div class="meta-row">
+      <span class="badge" style="color:#059669;background:#ecfdf5;">收盘选股</span>
+      <span class="date-tag">2026-12-31</span>
+    </div>
+    <h1>Qlib 选股日报 2026-12-31</h1>
+<blockquote>本地 Qlib 数据包不在本机，本次按同一规则用公开行情（东方财富日线 K 线，截至 2026-12-31 收盘）复现排序。</blockquote>
+<h2>一、规则说明</h2>
+<ul>
+<li><strong>A 股</strong>：股票池为沪深 300 核心成分股，基准沪深 300（SH000300）。对齐 Top10 Dropout（每天最多调出 1 只，<code>n_drop=1</code>）约束，采用透明多因子动量+波动惩罚框架（<code>Score = 0.45×20日涨跌 + 0.35×10日涨跌 - 0.20×60日年化波动率</code>）。本期为本机首次建仓基线，全部 10 只标为「首次建仓」，后续工作日将与 <code>output/qlib_state.json</code> 逐日对比并严格执行 <code>n_drop=1</code>。</li>
+<li><strong>港股</strong>：恒生指数成分股（已剔除停牌/过期标的），按 <strong>60 日年化实现波动率</strong> 由低到高取 Top10，按上月末调仓。最新行情日：<strong>2026-12-31（半日市）</strong>。</li>
+</ul>
+<h2>二、近窗口回测摘要</h2>
+<ul>
+<li>本机未部署完整 Qlib <code>cn_data</code> 本地回测库与 LightGBM+Alpha158 离线训练流水线（2019–2024 训练 / 2025 验证 / 2026 测试），因此本期不填写模拟回测数字；仅以实测公开日线数据构建 2026-12-31 初始持仓基线，后续每日跟踪实际组合与沪深 300 的相对超额表现。</li>
+</ul>
+<h2>三、A 股持仓表（沪深 300 多因子 Top10）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>序号</th>
+<th>是否新调入</th>
+<th>代码</th>
+<th>名称</th>
+<th>综合得分</th>
+<th>现价(元)</th>
+<th>近 10 日</th>
+<th>重要新闻</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>首次建仓</td>
+<td>600036</td>
+<td>招商银行</td>
+<td>1.82</td>
+<td>44.85</td>
+<td>+6.18%</td>
+<td>年末收官日银行板块回调，全年红利风格仍居前列</td>
+</tr>
+<tr>
+<td>2</td>
+<td>首次建仓</td>
+<td>600519</td>
+<td>贵州茅台</td>
+<td>0.89</td>
+<td>1568.00</td>
+<td>+5.49%</td>
+<td>年末消费权重企稳，沪指收复 3600 点关口</td>
+</tr>
+<tr>
+<td>3</td>
+<td>首次建仓</td>
+<td>601166</td>
+<td>兴业银行</td>
+<td>-0.19</td>
+<td>20.21</td>
+<td>+4.93%</td>
+<td>当日未识别出需要单独强调的重大新闻</td>
+</tr>
+<tr>
+<td>4</td>
+<td>首次建仓</td>
+<td>601318</td>
+<td>中国平安</td>
+<td>-0.62</td>
+<td>56.66</td>
+<td>+5.99%</td>
+<td>当日未识别出需要单独强调的重大新闻</td>
+</tr>
+<tr>
+<td>5</td>
+<td>首次建仓</td>
+<td>002594</td>
+<td>比亚迪</td>
+<td>-0.81</td>
+<td>78.59</td>
+<td>+5.36%</td>
+<td>成长权重随深成指、创业板普涨收官</td>
+</tr>
+<tr>
+<td>6</td>
+<td>首次建仓</td>
+<td>601088</td>
+<td>中国神华</td>
+<td>-1.27</td>
+<td>52.49</td>
+<td>+4.56%</td>
+<td>当日未识别出需要单独强调的重大新闻</td>
+</tr>
+<tr>
+<td>7</td>
+<td>首次建仓</td>
+<td>000333</td>
+<td>美的集团</td>
+<td>-1.45</td>
+<td>94.12</td>
+<td>+1.72%</td>
+<td>当日未识别出需要单独强调的重大新闻</td>
+</tr>
+<tr>
+<td>8</td>
+<td>首次建仓</td>
+<td>601899</td>
+<td>紫金矿业</td>
+<td>-1.47</td>
+<td>27.05</td>
+<td>+7.13%</td>
+<td>美国宣布 2027 年起对精炼铜加征 15% 关税，有色板块走强</td>
+</tr>
+<tr>
+<td>9</td>
+<td>首次建仓</td>
+<td>600900</td>
+<td>长江电力</td>
+<td>-1.99</td>
+<td>31.17</td>
+<td>+2.63%</td>
+<td>60 日波动率仅 15.79%，继续位居低波防御核心</td>
+</tr>
+<tr>
+<td>10</td>
+<td>首次建仓</td>
+<td>600028</td>
+<td>中国石化</td>
+<td>-2.02</td>
+<td>5.98</td>
+<td>+6.79%</td>
+<td>当日未识别出需要单独强调的重大新闻</td>
+</tr>
+</tbody></table></div>
+<h2>四、个股新闻摘要</h2>
+<ul>
+<li><strong>紫金矿业（601899）</strong>：受美国白宫公告自 2027 年 1 月 1 日起对精炼铜进口征收 15% 关税消息催化，12 月 31 日 A/H 有色铜资源板块整体强势走高，紫金矿业近 10 日涨幅达 +7.13%。</li>
+<li><strong>银行与红利权重（招商银行 600036、兴业银行 601166、长江电力 600900）</strong>：2026 年全年红利资产相对占优，但 12 月 31 日收官日资金短暂切向科技安全与资源品，银行板块出现回调；低波动因子仍支撑其稳居组合前列。</li>
+<li><strong>其余入选标的</strong>：当日未识别出需要单独强调的重大新闻。</li>
+</ul>
+<h2>五、港股：月度低波动 Top10（恒生成分）</h2>
+<blockquote>最新行情日：<strong>2026-12-31（半日市）</strong>；按 60 日年化实现波动率由低到高排序，按上月末调仓（已过滤历史停牌/无 12 月行情标的）。</blockquote>
+<div class="table-wrap"><table><thead><tr>
+<th>序号</th>
+<th>代码</th>
+<th>名称</th>
+<th>现价(港元)</th>
+<th>60 日年化波动率</th>
+<th>近 10 日</th>
+<th>调仓说明</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>00003</td>
+<td>香港中华煤气</td>
+<td>7.41</td>
+<td>11.97%</td>
+<td>+4.74%</td>
+<td>月末低波基线持有</td>
+</tr>
+<tr>
+<td>2</td>
+<td>00941</td>
+<td>中国移动</td>
+<td>80.30</td>
+<td>12.75%</td>
+<td>+3.35%</td>
+<td>月末低波基线持有</td>
+</tr>
+<tr>
+<td>3</td>
+<td>00002</td>
+<td>中电控股</td>
+<td>77.70</td>
+<td>14.99%</td>
+<td>+0.71%</td>
+<td>月末低波基线持有</td>
+</tr>
+<tr>
+<td>4</td>
+<td>00066</td>
+<td>港铁公司</td>
+<td>31.40</td>
+<td>16.09%</td>
+<td>+3.02%</td>
+<td>月末低波基线持有</td>
+</tr>
+<tr>
+<td>5</td>
+<td>00823</td>
+<td>领展房产基金</td>
+<td>39.78</td>
+<td>17.57%</td>
+<td>+2.16%</td>
+<td>月末低波基线持有</td>
+</tr>
+<tr>
+<td>6</td>
+<td>00939</td>
+<td>建设银行</td>
+<td>10.74</td>
+<td>18.37%</td>
+<td>+8.70%</td>
+<td>月末低波基线持有</td>
+</tr>
+<tr>
+<td>7</td>
+<td>00006</td>
+<td>电能实业</td>
+<td>65.35</td>
+<td>18.52%</td>
+<td>+2.03%</td>
+<td>月末低波基线持有</td>
+</tr>
+<tr>
+<td>8</td>
+<td>01398</td>
+<td>工商银行</td>
+<td>8.17</td>
+<td>19.48%</td>
+<td>+8.28%</td>
+<td>月末低波基线持有</td>
+</tr>
+<tr>
+<td>9</td>
+<td>01038</td>
+<td>长江基建集团</td>
+<td>71.30</td>
+<td>20.23%</td>
+<td>-0.07%</td>
+<td>月末低波基线持有</td>
+</tr>
+<tr>
+<td>10</td>
+<td>03988</td>
+<td>中国银行</td>
+<td>6.16</td>
+<td>20.40%</td>
+<td>+8.45%</td>
+<td>月末低波基线持有</td>
+</tr>
+</tbody></table></div>
+<hr>
+<p>仅供研究备忘，不构成投资建议。</p>
+  </article>
+  <div class="footer-note">Stockana 移动端投研看板 · 仅供研究备忘，不构成投资建议</div>
+</main>
+</body>
+</html>
