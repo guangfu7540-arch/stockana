@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>收盘复盘（2026-12-31）</title>
+<style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --code-bg: #f1f5f9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --card: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --code-bg: #1e293b;
+  }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 14px 48px;
+}
+.article {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.date-tag {
+  color: var(--muted);
+  font-size: 13px;
+}
+h1 { font-size: 22px; line-height: 1.35; margin: 4px 0 14px; letter-spacing: -0.01em; }
+h2 { font-size: 18px; line-height: 1.4; margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+h3 { font-size: 16px; line-height: 1.4; margin: 16px 0 8px; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 5px 0; }
+blockquote {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--code-bg);
+  border-radius: 0 8px 8px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+code {
+  background: var(--code-bg);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 420px;
+}
+th, td {
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th {
+  background: var(--code-bg);
+  font-weight: 600;
+  white-space: nowrap;
+}
+tr:last-child td { border-bottom: none; }
+hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+.footer-note {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+.tab-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.tab-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+.card-list { display: flex; flex-direction: column; gap: 10px; }
+.item-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.item-title { font-size: 16px; font-weight: 600; margin: 4px 0 4px; }
+.item-snippet { font-size: 13px; color: var(--muted); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="../index.html">← 全部报告</a>
+  <span class="date-tag">收盘复盘 · 2026-12-31</span>
+</header>
+<main class="container">
+  <article class="article">
+    <div class="meta-row">
+      <span class="badge" style="color:#2563eb;background:#eff6ff;">收盘复盘</span>
+      <span class="date-tag">2026-12-31</span>
+    </div>
+    <h1>收盘复盘（2026-12-31）</h1>
+<blockquote>交易日核验：2026-12-31（周四）为 A 股 2026 年度收官交易日，港股为元旦前夕半日市（12:00 收市），美股按最近一个已收盘交易日（2026-12-30）统计。以下数据均来自当日公开行情与财经信源。</blockquote>
+<h2>一、A 股总览</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>指数</th>
+<th>收盘点位</th>
+<th>当日涨跌幅</th>
+<th>2026 全年表现</th>
+</tr></thead><tbody>
+<tr>
+<td>上证指数</td>
+<td>3,610.97</td>
+<td>+0.76%</td>
+<td>-9.02%</td>
+</tr>
+<tr>
+<td>深证成指</td>
+<td>10,497.77</td>
+<td>+1.68%</td>
+<td>-22.38%</td>
+</tr>
+<tr>
+<td>创业板指</td>
+<td>2,227.20</td>
+<td>+1.45%</td>
+<td>-30.47%</td>
+</tr>
+<tr>
+<td>科创 50</td>
+<td>1,238.45</td>
+<td>+1.69%</td>
+<td>-7.87%</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>量能与广度</strong>：沪深京三市全天成交额约 <strong>1.32 万亿元</strong>（较前一日放量）；全市场上涨个股超 <strong>4,700 只</strong>（占比超 85%），下跌约 700 余只，沪指收复 3,600 点关口，普涨收官。</li>
+<li><strong>涨停与连板</strong>：全天约 <strong>80 只</strong>股票封死涨停，另有二十余只炸板；市场最高连板高度为 <strong>3 连板</strong>（中新赛克、吉大正元、天普股份等）。</li>
+</ul>
+<h2>二、行业与概念</h2>
+<ol>
+<li><strong>网络安全 / 数据安全（最强主线）</strong>：受海内外多起重大网络攻击事件（含海外科技公司及国内 AI 攻击事件）催化，资金回流 AI 原生安全与数据安全。板块掀起涨停潮，<strong>中新赛克（002912）</strong>、<strong>吉大正元（003029）</strong> 录得 3 连板，<strong>奇安信-U（688561）</strong>、<strong>紫光股份（000938）</strong>、迪普科技、三六零、南天信息等涨停或大涨。</li>
+<li><strong>工业金属 / 铜（强事件催化）</strong>：受美国宣布自 2027 年 1 月 1 日起对精炼铜进口加征 15% 关税刺激，<strong>洛阳钼业（603993）</strong>、金诚信、西部矿业、藏格矿业、北方铜业等集体涨停。</li>
+<li><strong>人形机器人</strong>：盘中活跃，宁波华翔、征和工业、宁波东力、华菱线缆等封板。</li>
+<li><strong>逆势回调方向</strong>：全年护盘抱团的<strong>银行股</strong>（交通银行、农业银行等跌超 2%）与<strong>房地产板块</strong>明显回调，呈现高低切换。</li>
+</ol>
+<h2>三、市场情绪</h2>
+<ul>
+<li><strong>赚钱效应回暖但高度受控</strong>：年末最后一日资金避险情绪缓解，普涨带动风险偏好修复，但连板高度止步 3 板且存在二十余只炸板，说明短线仍以事件驱动和超跌轮动为主，尚未进入高标接力周期。</li>
+<li><strong>风格切换信号</strong>：下半年抱团的银行红利资产回落，科技安全与资源品接棒领涨，需观察元旦后首个交易日成交额能否维持在 1.3 万亿元上方。</li>
+</ul>
+<h2>四、港股概况（半日市）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>指数</th>
+<th>收盘点位</th>
+<th>当日涨跌幅</th>
+<th>2026 全年表现</th>
+</tr></thead><tbody>
+<tr>
+<td>恒生指数</td>
+<td>22,773.48</td>
+<td>+0.22%</td>
+<td>-11.15%</td>
+</tr>
+<tr>
+<td>恒生科技指数</td>
+<td>3,528.55</td>
+<td>+0.09%</td>
+<td>-36.03%</td>
+</tr>
+<tr>
+<td>国企指数</td>
+<td>7,753.47</td>
+<td>+0.28%</td>
+<td>-13.02%</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>成交额</strong>：半日总成交额约 <strong>965.94 亿–1,068.30 亿港元</strong>（半日交投活跃，沪深港通暂停）。</li>
+<li><strong>明显上涨与强势方向</strong>：有色金属与铜业股领涨，<strong>五矿资源（01208）</strong> 涨约 14.91%、<strong>洛阳钼业（03993）</strong> 涨超 13.35%、<strong>中国有色矿业（01258）</strong> 涨超 9.18%、<strong>紫金矿业（02899）</strong> 涨逾 7%；黄金股（中国黄金国际等）与部分 CXO 医药股（药明生物、凯莱英）延续近期强势；大型互联网平台股相对承压。</li>
+</ul>
+<h2>五、美股概况（最近交易日：2026-12-30）</h2>
+<ul>
+<li><strong>大盘表现</strong>：受节假日清淡交投及美联储会议纪要偏鹰派影响，美股三连跌，标普 500 收跌 <strong>0.84%</strong>，纳斯达克综合指数收跌 <strong>0.83%</strong>。</li>
+<li><strong>当日涨幅 &gt; 10% 代表个股（剔除 ETF/权证）</strong>：</li>
+<li><strong>Rubrik（RBRK）</strong>：上涨 <strong>+10.17%</strong>，领涨网络安全软件板块；</li>
+<li><strong>BlackBerry（BB）</strong>：上涨 <strong>+11.66%</strong>，跟随安全板块走强；</li>
+<li>另铜矿龙头 <strong>Freeport-McMoRan（FCX）</strong> 亦受铜关税消息催化录得大涨（单日超 12%）。</li>
+<li><strong>近 20 日强势方向</strong>：集中在<strong>网络安全</strong>（CrowdStrike CRWD、Palo Alto PANW、Okta OKTA、SentinelOne S 等）与<strong>铜/贵金属矿业</strong>（FCX、SCCO、TECK、ERO 等）。</li>
+</ul>
+<h2>六、核心结论与主要风险</h2>
+<ul>
+<li><strong>核心结论</strong>：2026 收官日跨市场主线高度共振——<strong>「AI 网络安全」</strong>与<strong>「铜关税资源品」</strong>同步引爆 A 股、港股与美股，市场从年底防御抱团向主题进攻切换。</li>
+<li><strong>主要风险</strong>：</li>
+</ul>
+<ol>
+<li><strong>事件驱动持续性风险</strong>：网络安全涨停潮与精炼铜关税催化在节后存在获利盘兑现与分化风险；</li>
+<li><strong>海外流动性压制</strong>：美联储会议纪要偏鹰派、美债收益率高位，对全球科技成长估值仍有制约；</li>
+<li><strong>量能验证</strong>：元旦假期后需观察 A 股成交额及连板高度能否顺利突破 3 板压制。</li>
+</ol>
+<hr>
+<p>仅供研究备忘，不构成投资建议。</p>
+  </article>
+  <div class="footer-note">Stockana 移动端投研看板 · 仅供研究备忘，不构成投资建议</div>
+</main>
+</body>
+</html>

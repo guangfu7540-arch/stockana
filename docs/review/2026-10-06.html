@@ -1,0 +1,1178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>收盘复盘 2026-10-06</title>
+<style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --code-bg: #f1f5f9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --card: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --code-bg: #1e293b;
+  }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 14px 48px;
+}
+.article {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.date-tag {
+  color: var(--muted);
+  font-size: 13px;
+}
+h1 { font-size: 22px; line-height: 1.35; margin: 4px 0 14px; letter-spacing: -0.01em; }
+h2 { font-size: 18px; line-height: 1.4; margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+h3 { font-size: 16px; line-height: 1.4; margin: 16px 0 8px; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 5px 0; }
+blockquote {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--code-bg);
+  border-radius: 0 8px 8px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+code {
+  background: var(--code-bg);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 420px;
+}
+th, td {
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th {
+  background: var(--code-bg);
+  font-weight: 600;
+  white-space: nowrap;
+}
+tr:last-child td { border-bottom: none; }
+hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+.footer-note {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+.tab-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.tab-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+.card-list { display: flex; flex-direction: column; gap: 10px; }
+.item-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.item-title { font-size: 16px; font-weight: 600; margin: 4px 0 4px; }
+.item-snippet { font-size: 13px; color: var(--muted); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="../index.html">← 全部报告</a>
+  <span class="date-tag">收盘复盘 · 2026-10-06</span>
+</header>
+<main class="container">
+  <article class="article">
+    <div class="meta-row">
+      <span class="badge" style="color:#2563eb;background:#eff6ff;">收盘复盘</span>
+      <span class="date-tag">2026-10-06</span>
+    </div>
+    <h1>收盘复盘 2026-10-06</h1>
+<p>今天不是 A 股交易日，是港股交易日。上交所 2026 年 9 月 17 日公告（上证公告〔2026〕22 号）写明，10 月 1 日（星期四）至 10 月 7 日（星期三）休市，10 月 8 日（星期四）起照常开市。腾讯行情的上证指数、深证成指、创业板指时间戳仍是 202609301614 至 202609301615，点位停在 9 月 30 日收盘，没有 10 月 6 日的新成交。</p>
+<p>港交所 2026 年证券假期通告在 10 月只列 10 月 1 日国庆日和 10 月 19 日重阳节翌日。10 月 6 日不在这份假期表里。恒生指数日线有 2026-10-06 这根完整 K 线，腾讯行情时间戳是 2026/10/06 16:08 之后。港交所互联互通 2026 年日历在 10 月 1 日至 7 日写明南向交易关闭。本地市场开市，南向资金不在。</p>
+<p>写这篇复盘时是世界时 10 月 6 日 18 时之后，美东仍是下午。雅虎日线上 10 月 6 日已经有一根 K 线，但标普 500 成交量约 14.4 亿股，远小于 10 月 5 日的 58.4 亿股，收盘价还在随盘中变动。美股全部改用最近一个已经收盘的交易日，即 10 月 5 日（星期一）。下面的美股数字都来自该日收盘后的公开行情。</p>
+<h2>A 股总览</h2>
+<p>10 月 6 日 A 股没有成交。涨停家数、连板高度、上涨家数、下跌家数、成交额都没有当日口径。不把 9 月 30 日的涨停和连板写成今天的结果，也不把那天的个股放进今天的候选名单。</p>
+<p>最近一个 A 股交易日仍是 9 月 30 日。那份记录的用途是对照，不是今天的行情。这些价格要到 10 月 8 日才有下一次连续竞价。</p>
+<p>今日主线因此记为无。休市不是一条行业主线。</p>
+<h2>行业与概念</h2>
+<p>A 股行业和概念没有 10 月 6 日的涨跌。涨停池、炸板池、连板晋级率都没有新的收盘样本，本文不补造。</p>
+<p>能看见的行业分化在港股。指数上涨的同时，成交额大于 5000 万港元且涨幅不低于 5% 的有 14 只。它们集中在创新药、疫苗、CRO 和 CXO，另外加上智谱、万国数据、三环集团、奇瑞汽车、津上机床、极兔速递和比亚迪电子。权重金融和科网股当天多数小涨，不是这条 5% 名单的主体。</p>
+<p>光通信和半导体没有成为高成交上涨的主线。智通收评写光通信、半导体分化。华虹宏力在同一篇里收跌 1.64%，报 108.2 港元。中芯国际收 61.550 港元，涨 0.41%，成交额 3.48 亿港元，没有跨过 5%。</p>
+<h2>情绪</h2>
+<p>A 股情绪指标空缺。没有涨停、没有炸板、没有连板高度，封板成功率也无法计算。</p>
+<p>港股情绪是指数涨、高成交个股也偏涨，但成交很薄。新浪行情里成交额大于 5000 万港元的 181 只，上涨 125 只、下跌 51 只、平盘 5 只。125 除以 181 约 69.1%。赚钱效应比 10 月 2 日宽，仍然不是普涨到全部板块。港股通关闭，内地南向资金当天不能参与。本地成交 982.65 亿港元，和 10 月 5 日的 981.02 亿港元几乎一样，都远低于 9 月 30 日的 1871.58 亿港元。</p>
+<p>美股 10 月 5 日的指数上涨，个股两端分开。符合大涨三道门槛的有 16 只，近 20 个交易日涨幅大于 30% 的有 40 只。指数温和、个股剧烈，是当天的情绪结构。</p>
+<h2>港股概况</h2>
+<p>三大指数收涨。腾讯行情和智通、财联社收评的点位一致：</p>
+<div class="table-wrap"><table><thead><tr>
+<th>指数</th>
+<th>收盘</th>
+<th>涨跌</th>
+<th>涨跌幅</th>
+<th>前收</th>
+<th>开盘</th>
+<th>最高</th>
+<th>最低</th>
+</tr></thead><tbody>
+<tr>
+<td>恒生指数</td>
+<td>24280.56</td>
+<td>+240.22</td>
+<td>+1.00%</td>
+<td>24040.34</td>
+<td>24279.63</td>
+<td>24354.11</td>
+<td>24179.38</td>
+</tr>
+<tr>
+<td>恒生科技</td>
+<td>4223.08</td>
+<td>+39.40</td>
+<td>+0.94%</td>
+<td>4183.68</td>
+<td>4226.38</td>
+<td>4251.54</td>
+<td>4205.06</td>
+</tr>
+<tr>
+<td>国企指数</td>
+<td>8128.97</td>
+<td>+77.30</td>
+<td>+0.96%</td>
+<td>8051.67</td>
+<td>8131.19</td>
+<td>8154.37</td>
+<td>8098.00</td>
+</tr>
+</tbody></table></div>
+<p>240.22 除以 24040.34 等于 0.999%，腾讯显示 1.00%。39.40 除以 4183.68 等于 0.942%，显示 0.94%。77.30 除以 8051.67 等于 0.960%，显示 0.96%。</p>
+<p>成交额用腾讯恒指日线的成交字段。10 月 6 日是 98264784270，换成亿港元是 982.65。10 月 5 日同一字段是 98101632853，即 981.02 亿港元。今天多 1.63 亿港元。智通写全日成交 982.65 亿港元，和这个字段一致。</p>
+<p>权重股多数收涨，幅度小于医药和智谱：</p>
+<ul>
+<li>腾讯控股收 428.200 港元，涨 1.23%，成交额 42.86 亿港元。</li>
+<li>阿里巴巴－W 收 108.200 港元，涨 2.66%，成交额 34.10 亿港元。</li>
+<li>小米集团－W 收 24.260 港元，涨 1.59%，成交额 19.59 亿港元。</li>
+<li>友邦保险收 68.800 港元，跌 0.22%，成交额 18.60 亿港元。</li>
+<li>汇丰控股收 152.800 港元，涨 1.93%，成交额 12.34 亿港元。</li>
+<li>建设银行收 9.650 港元，涨 1.47%。工商银行收 7.580 港元，涨 1.68%。中国银行收 6.015 港元，涨 1.60%。中国平安收 51.550 港元，跌 0.39%。</li>
+<li>香港交易所收 380.000 港元，涨 0.53%。美团－W 收 70.800 港元，涨 0.21%。京东集团－SW 收 103.600 港元，涨 1.17%。快手－W 收 30.180 港元，涨 2.31%。百度集团－W 收 86.150 港元，涨 3.30%，成交额 7.69 亿港元。</li>
+<li>药明生物收 57.900 港元，涨 4.51%，成交额 11.01 亿港元。中国生物制药涨 4.32%，康方生物涨 4.34%，英矽智能涨 4.04%。这四只都在医药主线里，但涨幅不到 5%，不进入下面的明显上涨名单。</li>
+</ul>
+<p>明显上涨按两条同时满足来筛：当日成交额大于 5000 万港元，收盘涨幅不低于 5%。新浪按成交额排序，降到 5000 万港元以下后停止，得到 181 只。再按涨幅核对。涨幅很高但成交额不足的不计入。维亚生物收 1.825 港元，涨 23.31%，成交额 3971 万港元。亚盛医药收 30.780 港元，涨 9.77%，成交额 4870 万港元。歌礼制药－B 涨 11.84%，成交额 1440 万港元。三只都不到 5000 万港元。</p>
+<div class="table-wrap"><table><thead><tr>
+<th>代码</th>
+<th>名称</th>
+<th>涨跌幅</th>
+<th>收盘</th>
+<th>前收</th>
+<th>成交额</th>
+<th>近20日</th>
+</tr></thead><tbody>
+<tr>
+<td>01300</td>
+<td>俊知集团</td>
+<td>+23.76%</td>
+<td>3.490</td>
+<td>2.820</td>
+<td>0.87亿</td>
+<td>+75.8%</td>
+</tr>
+<tr>
+<td>06185</td>
+<td>康希诺生物</td>
+<td>+14.04%</td>
+<td>40.600</td>
+<td>35.600</td>
+<td>1.08亿</td>
+<td>+42.5%</td>
+</tr>
+<tr>
+<td>02315</td>
+<td>百奥赛图－B</td>
+<td>+11.47%</td>
+<td>79.700</td>
+<td>71.500</td>
+<td>0.53亿</td>
+<td>+37.4%</td>
+</tr>
+<tr>
+<td>09688</td>
+<td>再鼎医药</td>
+<td>+9.07%</td>
+<td>20.800</td>
+<td>19.070</td>
+<td>0.67亿</td>
+<td>+3.6%</td>
+</tr>
+<tr>
+<td>09973</td>
+<td>奇瑞汽车</td>
+<td>+7.95%</td>
+<td>26.340</td>
+<td>24.400</td>
+<td>1.11亿</td>
+<td>+4.5%</td>
+</tr>
+<tr>
+<td>01548</td>
+<td>金斯瑞生物科技</td>
+<td>+7.67%</td>
+<td>49.140</td>
+<td>45.640</td>
+<td>8.16亿</td>
+<td>+58.5%</td>
+</tr>
+<tr>
+<td>02513</td>
+<td>智谱</td>
+<td>+7.59%</td>
+<td>715.500</td>
+<td>665.000</td>
+<td>25.05亿</td>
+<td>-29.7%</td>
+</tr>
+<tr>
+<td>09698</td>
+<td>万国数据－SW</td>
+<td>+7.38%</td>
+<td>30.280</td>
+<td>28.200</td>
+<td>1.75亿</td>
+<td>-1.7%</td>
+</tr>
+<tr>
+<td>06951</td>
+<td>三环集团</td>
+<td>+7.07%</td>
+<td>137.800</td>
+<td>128.700</td>
+<td>0.70亿</td>
+<td>+13.9%</td>
+</tr>
+<tr>
+<td>02228</td>
+<td>晶泰控股</td>
+<td>+5.93%</td>
+<td>8.305</td>
+<td>7.840</td>
+<td>2.51亿</td>
+<td>+16.3%</td>
+</tr>
+<tr>
+<td>01651</td>
+<td>津上机床中国</td>
+<td>+5.43%</td>
+<td>51.300</td>
+<td>48.660</td>
+<td>1.03亿</td>
+<td>+0.4%</td>
+</tr>
+<tr>
+<td>06127</td>
+<td>昭衍新药</td>
+<td>+5.09%</td>
+<td>32.200</td>
+<td>30.640</td>
+<td>0.55亿</td>
+<td>+42.9%</td>
+</tr>
+<tr>
+<td>01519</td>
+<td>极兔速递－W</td>
+<td>+5.03%</td>
+<td>8.975</td>
+<td>8.545</td>
+<td>3.62亿</td>
+<td>-7.5%</td>
+</tr>
+<tr>
+<td>00285</td>
+<td>比亚迪电子</td>
+<td>+5.01%</td>
+<td>23.900</td>
+<td>22.760</td>
+<td>1.31亿</td>
+<td>-11.1%</td>
+</tr>
+</tbody></table></div>
+<p>近 20 个交易日走强：在这 181 只里，用腾讯日线收盘价计算，必须同时有 2026-09-07 和 2026-10-06 两根 K 线，涨幅不低于 20%。10 月 6 日往前数第 20 个港股交易日是 9 月 7 日，中间跳过 10 月 1 日假期和周末，包含 9 月 25 日。请求参数带前复权。这批股票返回的序列键是 day，不是 qfqday，涨幅按返回的收盘价计算。能对齐这两个日期的有 178 只，涨幅不低于 20% 的有 9 只。景旺电子、纳真科技、江波龙缺 9 月 7 日 K 线，不用更早一天回补。</p>
+<div class="table-wrap"><table><thead><tr>
+<th>代码</th>
+<th>名称</th>
+<th>9月7日</th>
+<th>10月6日</th>
+<th>20日涨幅</th>
+<th>当日涨跌</th>
+<th>成交额</th>
+</tr></thead><tbody>
+<tr>
+<td>01300</td>
+<td>俊知集团</td>
+<td>1.985</td>
+<td>3.490</td>
+<td>+75.8%</td>
+<td>+23.76%</td>
+<td>0.87亿</td>
+</tr>
+<tr>
+<td>01548</td>
+<td>金斯瑞生物科技</td>
+<td>31.000</td>
+<td>49.140</td>
+<td>+58.5%</td>
+<td>+7.67%</td>
+<td>8.16亿</td>
+</tr>
+<tr>
+<td>02342</td>
+<td>京信通信</td>
+<td>0.755</td>
+<td>1.190</td>
+<td>+57.6%</td>
+<td>+1.71%</td>
+<td>0.66亿</td>
+</tr>
+<tr>
+<td>01735</td>
+<td>中环新能源</td>
+<td>8.215</td>
+<td>12.420</td>
+<td>+51.2%</td>
+<td>-8.88%</td>
+<td>2.40亿</td>
+</tr>
+<tr>
+<td>06127</td>
+<td>昭衍新药</td>
+<td>22.540</td>
+<td>32.200</td>
+<td>+42.9%</td>
+<td>+5.09%</td>
+<td>0.55亿</td>
+</tr>
+<tr>
+<td>06185</td>
+<td>康希诺生物</td>
+<td>28.500</td>
+<td>40.600</td>
+<td>+42.5%</td>
+<td>+14.04%</td>
+<td>1.08亿</td>
+</tr>
+<tr>
+<td>02315</td>
+<td>百奥赛图－B</td>
+<td>58.000</td>
+<td>79.700</td>
+<td>+37.4%</td>
+<td>+11.47%</td>
+<td>0.53亿</td>
+</tr>
+<tr>
+<td>03396</td>
+<td>联想控股</td>
+<td>19.090</td>
+<td>24.060</td>
+<td>+26.0%</td>
+<td>-2.75%</td>
+<td>0.72亿</td>
+</tr>
+<tr>
+<td>03696</td>
+<td>英矽智能</td>
+<td>47.660</td>
+<td>59.300</td>
+<td>+24.4%</td>
+<td>+4.04%</td>
+<td>2.91亿</td>
+</tr>
+</tbody></table></div>
+<p>对得上公开文本的个股，文本和价格分开：</p>
+<ul>
+<li>俊知集团：收盘涨 23.76% 至 3.490 港元，前收 2.820，成交额 0.87 亿港元。最高 3.670。近 20 日从 1.985 涨到 3.490，涨 75.8%。智通收评转述，公司近日以 4.55 亿元竞得青海中利光纤技术有限公司 100% 股权，并写已投产产能和三期停工后的规划。这篇没有打开通告，“近日”不是 10 月 6 日新成交的证明。</li>
+<li>康希诺生物：收盘涨 14.04% 至 40.600 港元，成交额 1.08 亿港元。近 20 日涨 42.5%。财联社和智通把它放在药品股、生物技术股里。没有打开 10 月 6 日的公司新公告。板块背景是智通写的两句：2026 年 ESMO 年会定在 10 月 23 日至 27 日，摘要里有中国公司的研究；小摩研报继续看好生物科技及 CXO。两句都不是康希诺自己的订单。</li>
+<li>百奥赛图－B：收盘涨 11.47% 至 79.700 港元，前收 71.500，成交额 0.53 亿港元，最高 80.650。近 20 日涨 37.4%。港股解码 15 时 16 分的稿写涨 10.63%、报 79.1 港元，那是发稿时的价格，不是收盘。同一篇写此次上涨不是公司突发利好，是板块共振，并复述上半年营收和利润。上半年数字不是 10 月 6 日新业绩。</li>
+<li>再鼎医药：收盘涨 9.07% 至 20.800 港元，成交额 0.67 亿港元。近 20 日只涨 3.6%。财联社把它放在药品股。没有把行情页面上的旧季报改写成今天的新公告。</li>
+<li>奇瑞汽车：收盘涨 7.95% 至 26.340 港元，前收 24.400，成交额 1.11 亿港元。近 20 日涨 4.5%。智通早盘稿经长桥转载，写集团 9 月销售 292308 辆、同比增长 4.2%，出口 207814 辆；前三季度销售 2206789 辆、同比增长 9.9%，出口 1551178 辆、同比增长 65.6%。稿里的 25.86 港元、涨 5.98% 是早盘，不是收盘。销量稿不是交易所公告原件。</li>
+<li>金斯瑞生物科技：收盘涨 7.67% 至 49.140 港元，成交额 8.16 亿港元，是这 14 只里成交第二大的一只。近 20 日从 31.000 涨到 49.140，涨 58.5%。诺贝尔奖官网写，10 月 5 日把生理学或医学奖授予 Karl Deisseroth、Peter Hegemann 和 Georg Nagel。财联社 10 月 6 日写，金斯瑞全资子公司金斯康科技（南京）持股 19% 的南京华泰金斯瑞生物医药持有中眸医疗 11.88% 股权，中眸官网把 Georg Nagel 列为科学顾问。19% 和 11.88% 来自这篇财联社，不是这次打开的工商底档。凤凰网对中眸创始人的访谈确认 Nagel 是科学顾问，没有重复这两个持股比例。</li>
+<li>智谱：收盘涨 7.59% 至 715.500 港元，前收 665.000，成交额 25.05 亿港元，是当天高成交上涨里最大的一笔。最高 727.000。近 20 日仍跌 29.7%，当天上涨留在更长一段下跌里。财联社写 GLM-5.3 上架 Amazon Bedrock。智通收评写 AWS 按调用量与智谱收入分成，并转述高盛把 2026 年底 ARR 预期由 27 亿美元上调至 32 亿美元，高于公司自己的 30 亿美元目标。分成条款和研报原文这篇没有打开，不把 32 亿美元写成已经入账的收入。</li>
+<li>万国数据－SW：收盘涨 7.38% 至 30.280 港元，成交额 1.75 亿港元。近 20 日跌 1.7%。真灼财经 14 时 20 分写早盘一度报 30.22 港元，把上涨连到智谱接入亚马逊云抬升算力预期，并复述 8 月已经披露的收入指引和资本开支。指引不是 10 月 6 日新公告。30.22 不是收盘。</li>
+<li>三环集团：收盘涨 7.07% 至 137.800 港元，成交额 0.70 亿港元。近 20 日涨 13.9%，不到 20% 的走强门槛。每日经济新闻写，三星电机披露一份 AI 服务器用 MLCC 供货合同，金额约 2856.11 亿韩元（约合 2.10 亿美元），期限是 2027 年。合同主体是三星电机，不是三环。同一篇里的上半年收入 64.23 亿元、归母净利润 19.32 亿元，是已披露业绩，不是今天的新报表。</li>
+<li>晶泰控股：收盘涨 5.93% 至 8.305 港元，成交额 2.51 亿港元。智通把它和金斯瑞、药明生物放在创新药及 CRO 一段。近 20 日涨 16.3%。没有打开 10 月 6 日新合同。</li>
+<li>津上机床中国：收盘涨 5.43% 至 51.300 港元，成交额 1.03 亿港元。近 20 日涨 0.4%。没有检索到 10 月 6 日新的公司公告。</li>
+<li>昭衍新药：收盘涨 5.09% 至 32.200 港元，成交额 0.55 亿港元。近 20 日涨 42.9%。财联社收评把它和金斯瑞、维亚生物放在摩根大通重审利率影响的 CXO 一段。研报不是公司订单。</li>
+<li>极兔速递－W：收盘涨 5.03% 至 8.975 港元，成交额 3.62 亿港元。智通写它领涨蓝筹，并写 10 月 5 日回购 464 万股、耗资 3965.4 万港元；9 月 1 日以来累计回购 5644.26 万股、金额 5.1 亿港元。回购通告这篇没有打开。近 20 日仍跌 7.5%。</li>
+<li>比亚迪电子：收盘涨 5.01% 至 23.900 港元，前收 22.760，成交额 1.31 亿港元。1.140 除以 22.760 等于 5.009%，腾讯显示 5.01%。智通把它列为上涨蓝筹，没有写新订单。近 20 日跌 11.1%。</li>
+</ul>
+<p>20 日名单里当天没有大涨的，公开文本更薄。京信通信 20 日涨 57.6%，当天只涨 1.71%，收 1.190 港元。中环新能源 20 日涨 51.2%，当天跌 8.88%，收 12.420 港元。10 月 2 日复盘写过更名转述，不是 10 月 6 日的新公告。联想控股当天跌 2.75%。英矽智能当天涨 4.04%，不到 5%，财联社把它放在药品股。</p>
+<p>智通还写内房冲高回落，点名世茂、远洋、富力、雅居乐。这些价格很低，不在成交额大于 5000 万港元的 181 只里，不放进候选名单。</p>
+<p>港股可以概括成：恒指、恒生科技、国企指数都收涨，涨幅都在 1 个点附近，成交额 982.65 亿港元，只比 10 月 5 日多 1.63 亿港元。南向关闭。成交额过 5000 万港元且涨幅不低于 5% 的 14 只，主线在创新药、疫苗、CRO 和 CXO，智谱是成交最大的另一条。药明生物涨 4.51%、成交 11.01 亿港元，方向相同，但没有跨过 5%。</p>
+<h2>美股概况</h2>
+<p>最近一个已经收盘的美股交易日是 10 月 5 日。雅虎日线的指数收盘是：</p>
+<div class="table-wrap"><table><thead><tr>
+<th>指数</th>
+<th>10月5日收盘</th>
+<th>10月2日收盘</th>
+<th>涨跌点数</th>
+<th>涨跌幅</th>
+</tr></thead><tbody>
+<tr>
+<td>道指</td>
+<td>51267.90</td>
+<td>51176.96</td>
+<td>+90.94</td>
+<td>+0.18%</td>
+</tr>
+<tr>
+<td>标普500</td>
+<td>7773.95</td>
+<td>7722.72</td>
+<td>+51.23</td>
+<td>+0.66%</td>
+</tr>
+<tr>
+<td>纳指</td>
+<td>27477.31</td>
+<td>27190.86</td>
+<td>+286.45</td>
+<td>+1.05%</td>
+</tr>
+<tr>
+<td>费城半导体</td>
+<td>13172.74</td>
+<td>13136.67</td>
+<td>+36.07</td>
+<td>+0.27%</td>
+</tr>
+</tbody></table></div>
+<p>90.94 除以 51176.96 等于 0.178%，四舍五入是 0.18%。51.23 除以 7722.72 等于 0.663%，是 0.66%。286.45 除以 27190.86 等于 1.053%，是 1.05%。36.07 除以 13136.67 等于 0.275%，是 0.27%。个股筛选用的是同一套雅虎日线，指数也用雅虎。</p>
+<p>当日大涨同时满足三条：10 月 5 日涨幅大于 10%，总市值大于 10 亿美元，当日成交额大于 5000 万美元。涨幅用雅虎 10 月 5 日收盘除以 10 月 2 日收盘。成交额用 10 月 5 日收盘价乘成交量。市值用纳斯达克筛选器的市值除以筛选器最新价，再乘 10 月 5 日收盘价，用来把盘中市值折回 10 月 5 日。样本先取筛选器里市值不低于 5 亿美元的股票，剔除权证、优先股、票据和债券，保留普通股和代表普通股的美国存托凭证。第一轮误把“Depositary Shares”全部剔除，补上了因此漏掉的存托凭证。代表优先股的存托凭证仍然剔除，其中 Itau 的 ITUB 写明每份代表 500 股优先股，不因为价格上涨进入名单。</p>
+<p>过线的有 16 只：</p>
+<div class="table-wrap"><table><thead><tr>
+<th>代码</th>
+<th>名称</th>
+<th>涨幅</th>
+<th>收盘</th>
+<th>前收</th>
+<th>成交额</th>
+<th>估算市值</th>
+<th>20日</th>
+</tr></thead><tbody>
+<tr>
+<td>PTC</td>
+<td>PTC</td>
+<td>+33.49%</td>
+<td>192.26</td>
+<td>144.03</td>
+<td>56.82亿美元</td>
+<td>209亿</td>
+<td>+36.3%</td>
+</tr>
+<tr>
+<td>XP</td>
+<td>XP</td>
+<td>+30.93%</td>
+<td>28.15</td>
+<td>21.50</td>
+<td>13.58亿美元</td>
+<td>146亿</td>
+<td>+41.7%</td>
+</tr>
+<tr>
+<td>PCVX</td>
+<td>Vaxcyte</td>
+<td>+30.70%</td>
+<td>73.82</td>
+<td>56.48</td>
+<td>11.00亿美元</td>
+<td>110亿</td>
+<td>+20.7%</td>
+</tr>
+<tr>
+<td>RXO</td>
+<td>RXO</td>
+<td>+22.54%</td>
+<td>28.65</td>
+<td>23.38</td>
+<td>5.94亿美元</td>
+<td>47亿</td>
+<td>+38.7%</td>
+</tr>
+<tr>
+<td>PAGS</td>
+<td>PagSeguro</td>
+<td>+21.40%</td>
+<td>10.95</td>
+<td>9.02</td>
+<td>2.06亿美元</td>
+<td>32亿</td>
+<td>+12.5%</td>
+</tr>
+<tr>
+<td>STNE</td>
+<td>StoneCo</td>
+<td>+20.84%</td>
+<td>11.54</td>
+<td>9.55</td>
+<td>3.40亿美元</td>
+<td>28亿</td>
+<td>+14.1%</td>
+</tr>
+<tr>
+<td>NVAX</td>
+<td>Novavax</td>
+<td>+20.08%</td>
+<td>12.56</td>
+<td>10.46</td>
+<td>3.59亿美元</td>
+<td>21亿</td>
+<td>+22.9%</td>
+</tr>
+<tr>
+<td>INTR</td>
+<td>Inter</td>
+<td>+19.71%</td>
+<td>6.56</td>
+<td>5.48</td>
+<td>1.86亿美元</td>
+<td>29亿</td>
+<td>+15.9%</td>
+</tr>
+<tr>
+<td>BBD</td>
+<td>Bradesco</td>
+<td>+18.63%</td>
+<td>4.33</td>
+<td>3.65</td>
+<td>5.52亿美元</td>
+<td>484亿</td>
+<td>+24.8%</td>
+</tr>
+<tr>
+<td>SBS</td>
+<td>Sabesp</td>
+<td>+16.36%</td>
+<td>6.26</td>
+<td>5.38</td>
+<td>1.80亿美元</td>
+<td>221亿</td>
+<td>+21.6%</td>
+</tr>
+<tr>
+<td>RXRX</td>
+<td>Recursion</td>
+<td>+16.02%</td>
+<td>4.78</td>
+<td>4.12</td>
+<td>3.21亿美元</td>
+<td>26亿</td>
+<td>+31.7%</td>
+</tr>
+<tr>
+<td>ARCO</td>
+<td>Arcos Dorados</td>
+<td>+13.92%</td>
+<td>8.10</td>
+<td>7.11</td>
+<td>0.58亿美元</td>
+<td>17亿</td>
+<td>-0.9%</td>
+</tr>
+<tr>
+<td>NU</td>
+<td>Nu Holdings</td>
+<td>+13.03%</td>
+<td>15.18</td>
+<td>13.43</td>
+<td>27.39亿美元</td>
+<td>737亿</td>
+<td>-1.2%</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td>Petrobras</td>
+<td>+11.50%</td>
+<td>24.14</td>
+<td>21.65</td>
+<td>16.96亿美元</td>
+<td>1556亿</td>
+<td>+20.0%</td>
+</tr>
+<tr>
+<td>GMAB</td>
+<td>Genmab</td>
+<td>+10.73%</td>
+<td>38.48</td>
+<td>34.75</td>
+<td>4.77亿美元</td>
+<td>49亿</td>
+<td>+14.5%</td>
+</tr>
+<tr>
+<td>AZTA</td>
+<td>Azenta</td>
+<td>+10.27%</td>
+<td>42.73</td>
+<td>38.75</td>
+<td>1.01亿美元</td>
+<td>19亿</td>
+<td>+36.4%</td>
+</tr>
+</tbody></table></div>
+<p>差一点没进名单的，写在这里，避免和过线的混在一起。Cemig（CIG）涨 10.70%，成交额 4201 万美元。Xeris（XERS）涨 11.56%，成交额 4719 万美元。两只都小于 5000 万。Alamar（ALMR）成交额 2176 万美元，Alvotech（ALVO）1711 万美元，PicS（PICS）涨 27.83% 但成交额只有 2025 万美元，AGI（AGBK）涨 23.44%、成交额 529 万美元。Bradesco 另一条存托凭证 BBDO 涨 18.99%，成交额只有 98 万美元。Ginkgo（DNA）涨 21.30%，估算市值约 9.6 亿美元，不到 10 亿。这 8 只不进入候选名单。</p>
+<p>过线 16 只里，能对上公开文本的是收购、临床试验和巴西选举这三组，其余只有价格：</p>
+<ul>
+<li>PTC：收盘涨 33.49% 至 192.26 美元，前收 144.03。开盘 195.84，最高 196.05，最低 191.92。收盘低于开盘，仍高于前收。成交额 56.82 亿美元。公司与施耐德电气 10 月 5 日的联合公告写，已签署最终协议，股东将获得每股 205 美元现金；相对公告前收盘价溢价 42.3%；股权价值约 226 亿美元，企业价值 237 亿美元；交割预计在 2027 年三季度，需要股东过半数和监管许可。42.3% 是要约价相对前收，不是收盘涨幅。收盘 192.26 美元低于 205 美元。20 日涨 36.3%。</li>
+<li>Vaxcyte：收盘涨 30.70% 至 73.82 美元，前收 56.48。开盘 87.21，最高 90.75，最低 71.60，收盘明显低于最高价。成交额 11.00 亿美元。公司 10 月 5 日 8-K 和新闻稿写，成人三期 OPUS-1 的 VAX-31 达到预设的共同主要免疫原性终点；50 岁及以上与 PCV20 和/或 PCV21 共有的 28 个血清型达到非劣效，独有的三个血清型及交叉反应血清型 20B 达到优效；安全性与对照相似。公司写 OPUS-2、OPUS-3 的结果预计在 2027 年上半年，生物制品许可申请计划在 2028 年上半年提交。达到终点不是已经获批，也不是销售额。20 日涨 20.7%，不到 30%。</li>
+<li>RXO：收盘涨 22.54% 至 28.65 美元，前收 23.38。开盘 29.00，最高 29.11，最低 28.03。成交额 5.94 亿美元。C.H. Robinson 10 月 5 日公告写，将以现金加股票收购 RXO，隐含对价每股 30.25 美元，其中现金 17.25 美元、股票 0.0856 股；相对 10 月 2 日收盘溢价 29%；隐含交易价值 58 亿美元；预计 2027 年上半年交割。收盘 28.65 美元低于 30.25 美元。同一天 C.H. Robinson 收 140.61 美元，跌 10.85%，收购方没有一起涨。20 日涨 38.7%。</li>
+<li>Nu Holdings：收盘涨 13.03% 至 15.18 美元，前收 13.43，成交额 27.39 亿美元，估算市值约 737 亿美元。The Motley Fool 10 月 5 日写，巴西总统选举首轮没有人过半，Flávio Bolsonaro 得票 47%，Lula 45.1%，计票超过 99%，决选在 10 月 25 日。雅虎同日报道也把 Nu、巴西石油和 MercadoLibre 的上涨连到这个首轮结果。MercadoLibre 当天涨 9.67%，不到 10%，不进入名单。20 日 Nu 仍跌 1.2%。选举结果不是已经落地的税率。</li>
+<li>同一天跟着巴西资产上涨、但没有逐家打开公司新公告的，是 XP、PagSeguro、StoneCo、Inter、Bradesco、Sabesp 和 Petrobras。XP 收 28.15 美元，涨 30.93%，成交额 13.58 亿美元，20 日涨 41.7%。PagSeguro 收 10.95 美元，涨 21.40%。StoneCo 收 11.54 美元，涨 20.84%。Inter 收 6.56 美元，涨 19.71%。Bradesco 收 4.33 美元，涨 18.63%，成交额 5.52 亿美元。Sabesp 收 6.26 美元，涨 16.36%。Petrobras 收 24.14 美元，涨 11.50%，成交额 16.96 亿美元，估算市值约 1556 亿美元，是这 16 只里市值最大的一只。一篇把 PagSeguro 写成早盘 10.76 美元、涨 19.3% 的稿，和收盘 10.95 美元不是同一个价，正文用收盘。</li>
+<li>Novavax：收盘涨 20.08% 至 12.56 美元，最高 13.39，最低 10.28，成交额 3.59 亿美元。苯辛那把上涨和生物技术交易、俄罗斯实验室疑似瘟疫的头条放在一起。这篇没有打开 10 月 5 日的公司新闻稿，不把未核对的疫苗批准写成已经确认的特许权使用费。20 日涨 22.9%。</li>
+<li>Recursion：收盘涨 16.02% 至 4.78 美元，成交额 3.21 亿美元。20 日涨 31.7%。没有检索到 10 月 5 日公司新公告。</li>
+<li>Arcos Dorados：收盘涨 13.92% 至 8.10 美元，成交额 5780 万美元，刚过 5000 万。20 日跌 0.9%。没有检索到 10 月 5 日公司新公告，也不把巴西选举写成这家公司的合同。</li>
+<li>Genmab：收盘涨 10.73% 至 38.48 美元，开盘 35.09，最高 40.17，成交额 4.77 亿美元。没有检索到 10 月 5 日公司新公告。20 日涨 14.5%。</li>
+<li>Azenta：收盘涨 10.27% 至 42.73 美元，前收 38.75。10 月 2 日已经从 34.48 收到 38.75，10 月 5 日是连续第二个上涨日。成交额 1.01 亿美元。没有检索到 10 月 5 日公司新公告。20 日涨 36.4%。</li>
+</ul>
+<p>近 20 个交易日涨幅用同一套雅虎收盘，区间固定为 2026-09-04 收盘至 2026-10-05 收盘。9 月 4 日是 10 月 5 日往前第 20 个美股交易日，中间避开了 9 月 7 日劳工节。涨幅大于 30%、按上面的方法估算总市值大于 10 亿美元，并已剔除 ETF、权证、优先股和杠杆产品的，有 40 只。这个名单没有再套用“当日成交额大于 5000 万美元”。抽查的复权收盘和未复权收盘在过线个股上没有差别，正文用未复权收盘。</p>
+<p>按纳斯达克筛选器的 sector 字段，Technology 17 只、Health Care 10 只、Consumer Discretionary 7 只、Finance 3 只、Industrials 3 只。这是筛选器的标签。10x Genomics 被标成 Industrials。</p>
+<div class="table-wrap"><table><thead><tr>
+<th>代码</th>
+<th>名称</th>
+<th>20日涨幅</th>
+<th>10月5日</th>
+<th>9月4日</th>
+<th>当日涨跌</th>
+<th>估算市值</th>
+<th>行业标签</th>
+</tr></thead><tbody>
+<tr>
+<td>KOD</td>
+<td>Kodiak Sciences</td>
+<td>+165.30%</td>
+<td>93.81</td>
+<td>35.36</td>
+<td>-0.68%</td>
+<td>59亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>GRAL</td>
+<td>GRAIL</td>
+<td>+91.78%</td>
+<td>154.08</td>
+<td>80.34</td>
+<td>+7.55%</td>
+<td>69亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>MXL</td>
+<td>MaxLinear</td>
+<td>+68.14%</td>
+<td>105.49</td>
+<td>62.74</td>
+<td>-0.42%</td>
+<td>96亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>TWST</td>
+<td>Twist Bioscience</td>
+<td>+64.37%</td>
+<td>205.00</td>
+<td>124.72</td>
+<td>+8.66%</td>
+<td>136亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>SDGR</td>
+<td>Schrödinger</td>
+<td>+62.27%</td>
+<td>32.60</td>
+<td>20.09</td>
+<td>+7.56%</td>
+<td>24亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>VICR</td>
+<td>Vicor</td>
+<td>+62.08%</td>
+<td>305.61</td>
+<td>188.55</td>
+<td>-1.07%</td>
+<td>141亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>IOVA</td>
+<td>Iovance</td>
+<td>+60.98%</td>
+<td>14.15</td>
+<td>8.79</td>
+<td>-0.49%</td>
+<td>64亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>SECZ</td>
+<td>Securitize</td>
+<td>+57.68%</td>
+<td>11.70</td>
+<td>7.42</td>
+<td>-9.93%</td>
+<td>19亿</td>
+<td>Finance</td>
+</tr>
+<tr>
+<td>TXG</td>
+<td>10x Genomics</td>
+<td>+56.01%</td>
+<td>97.74</td>
+<td>62.65</td>
+<td>+4.53%</td>
+<td>127亿</td>
+<td>Industrials</td>
+</tr>
+<tr>
+<td>ACVA</td>
+<td>ACV Auctions</td>
+<td>+50.43%</td>
+<td>10.50</td>
+<td>6.98</td>
+<td>+0.48%</td>
+<td>18亿</td>
+<td>Consumer Discretionary</td>
+</tr>
+<tr>
+<td>COHU</td>
+<td>Cohu</td>
+<td>+45.37%</td>
+<td>73.73</td>
+<td>50.72</td>
+<td>+0.34%</td>
+<td>35亿</td>
+<td>Industrials</td>
+</tr>
+<tr>
+<td>P</td>
+<td>Everpure</td>
+<td>+44.59%</td>
+<td>143.88</td>
+<td>99.51</td>
+<td>+2.67%</td>
+<td>479亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>BAND</td>
+<td>Bandwidth</td>
+<td>+42.86%</td>
+<td>62.53</td>
+<td>43.77</td>
+<td>-1.90%</td>
+<td>20亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>ODD</td>
+<td>Oddity Tech</td>
+<td>+42.47%</td>
+<td>19.59</td>
+<td>13.75</td>
+<td>+3.65%</td>
+<td>11亿</td>
+<td>Consumer Discretionary</td>
+</tr>
+<tr>
+<td>FORM</td>
+<td>FormFactor</td>
+<td>+42.44%</td>
+<td>147.99</td>
+<td>103.90</td>
+<td>-0.78%</td>
+<td>116亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>XP</td>
+<td>XP</td>
+<td>+41.74%</td>
+<td>28.15</td>
+<td>19.86</td>
+<td>+30.93%</td>
+<td>146亿</td>
+<td>Finance</td>
+</tr>
+<tr>
+<td>AXTI</td>
+<td>AXT</td>
+<td>+40.59%</td>
+<td>86.66</td>
+<td>61.64</td>
+<td>+0.92%</td>
+<td>57亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>PS</td>
+<td>Pershing Square</td>
+<td>+40.40%</td>
+<td>54.87</td>
+<td>39.08</td>
+<td>+4.00%</td>
+<td>219亿</td>
+<td>Finance</td>
+</tr>
+<tr>
+<td>MRNA</td>
+<td>Moderna</td>
+<td>+39.62%</td>
+<td>203.21</td>
+<td>145.55</td>
+<td>+6.95%</td>
+<td>811亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>RXO</td>
+<td>RXO</td>
+<td>+38.67%</td>
+<td>28.65</td>
+<td>20.66</td>
+<td>+22.54%</td>
+<td>47亿</td>
+<td>Consumer Discretionary</td>
+</tr>
+<tr>
+<td>LIND</td>
+<td>Lindblad</td>
+<td>+37.61%</td>
+<td>35.60</td>
+<td>25.87</td>
+<td>+2.36%</td>
+<td>23亿</td>
+<td>Consumer Discretionary</td>
+</tr>
+<tr>
+<td>QMCO</td>
+<td>Quantum</td>
+<td>+37.53%</td>
+<td>34.01</td>
+<td>24.73</td>
+<td>-1.42%</td>
+<td>13亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>CDNA</td>
+<td>CareDx</td>
+<td>+37.28%</td>
+<td>69.85</td>
+<td>50.88</td>
+<td>+4.02%</td>
+<td>36亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>AZTA</td>
+<td>Azenta</td>
+<td>+36.39%</td>
+<td>42.73</td>
+<td>31.33</td>
+<td>+10.27%</td>
+<td>19亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>PTC</td>
+<td>PTC</td>
+<td>+36.34%</td>
+<td>192.26</td>
+<td>141.02</td>
+<td>+33.49%</td>
+<td>209亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>CEVA</td>
+<td>CEVA</td>
+<td>+36.03%</td>
+<td>36.66</td>
+<td>26.95</td>
+<td>-1.19%</td>
+<td>10亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>SEI</td>
+<td>Solaris Energy</td>
+<td>+35.91%</td>
+<td>74.75</td>
+<td>55.00</td>
+<td>-0.24%</td>
+<td>57亿</td>
+<td>Consumer Discretionary</td>
+</tr>
+<tr>
+<td>ILMN</td>
+<td>Illumina</td>
+<td>+34.58%</td>
+<td>293.69</td>
+<td>218.22</td>
+<td>+7.56%</td>
+<td>443亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>VIAV</td>
+<td>Viavi</td>
+<td>+34.57%</td>
+<td>46.91</td>
+<td>34.86</td>
+<td>-0.40%</td>
+<td>116亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>IMOS</td>
+<td>ChipMOS</td>
+<td>+34.37%</td>
+<td>77.41</td>
+<td>57.61</td>
+<td>-7.07%</td>
+<td>27亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>SG</td>
+<td>Sweetgreen</td>
+<td>+32.89%</td>
+<td>9.09</td>
+<td>6.84</td>
+<td>-0.11%</td>
+<td>11亿</td>
+<td>Consumer Discretionary</td>
+</tr>
+<tr>
+<td>AMD</td>
+<td>超威半导体</td>
+<td>+32.28%</td>
+<td>631.75</td>
+<td>477.57</td>
+<td>-0.34%</td>
+<td>10313亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>NTSK</td>
+<td>Netskope</td>
+<td>+32.14%</td>
+<td>18.42</td>
+<td>13.94</td>
+<td>+3.77%</td>
+<td>75亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>GME</td>
+<td>GameStop</td>
+<td>+31.73%</td>
+<td>25.24</td>
+<td>19.16</td>
+<td>+2.19%</td>
+<td>127亿</td>
+<td>Consumer Discretionary</td>
+</tr>
+<tr>
+<td>RXRX</td>
+<td>Recursion</td>
+<td>+31.68%</td>
+<td>4.78</td>
+<td>3.63</td>
+<td>+16.02%</td>
+<td>26亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>HPE</td>
+<td>慧与</td>
+<td>+31.46%</td>
+<td>68.36</td>
+<td>52.00</td>
+<td>-1.40%</td>
+<td>907亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>RBRK</td>
+<td>Rubrik</td>
+<td>+30.97%</td>
+<td>122.68</td>
+<td>93.67</td>
+<td>+3.46%</td>
+<td>254亿</td>
+<td>Technology</td>
+</tr>
+<tr>
+<td>ABSI</td>
+<td>Absci</td>
+<td>+30.73%</td>
+<td>11.53</td>
+<td>8.82</td>
+<td>+4.16%</td>
+<td>20亿</td>
+<td>Health Care</td>
+</tr>
+<tr>
+<td>MTRN</td>
+<td>Materion</td>
+<td>+30.68%</td>
+<td>319.18</td>
+<td>244.24</td>
+<td>+2.25%</td>
+<td>66亿</td>
+<td>Industrials</td>
+</tr>
+<tr>
+<td>SMTC</td>
+<td>Semtech</td>
+<td>+30.39%</td>
+<td>192.83</td>
+<td>147.89</td>
+<td>-1.05%</td>
+<td>180亿</td>
+<td>Technology</td>
+</tr>
+</tbody></table></div>
+<p>CEVA 的估算市值约 10.3 亿美元，刚过 10 亿美元。保留，同时标明这个口径很贴近门槛。这 40 只没有逐家打开 10 月 5 日新公告。除了已经写过的 PTC、XP、RXO、Azenta 和 Recursion，其余名字只说明价格已经走强，不补一条没有来源的上涨原因。Everpure 用的是雅虎给出的公司名称，不因为代码是 P 就改写成另一家公司。Pershing Square 用的是筛选器名称 Pershing Square Inc.。</p>
+<p>美股可以概括成：10 月 5 日道指涨 0.18%，标普 500 涨 0.66%，纳指涨 1.05%，费城半导体只涨 0.27%。真正跨过 10% 涨幅、10 亿美元市值和 5000 万美元成交额的有 16 只。其中 PTC 和 RXO 对应已经签署、尚未交割的现金或现金加股票协议，收盘都低于写出的对价。Vaxcyte 对应已经公布的三期终点，申请还写在 2028 年上半年。巴西相关的 8 只对应的是 10 月 4 日首轮选举后的资产重定价，决选在 10 月 25 日。20 日强势的 40 只里，筛选器把 17 只标成科技、10 只标成医疗保健。</p>
+<h2>核心结论</h2>
+<ol>
+<li>A 股 10 月 6 日休市。涨停家数、连板高度、当日主线都没有。候选名单里的 A 股因此为空。下一交易日是 10 月 8 日。</li>
+<li>港股 10 月 6 日开市，南向关闭。恒指收 24280.56 点，涨 1.00%；恒生科技涨 0.94%；国企指数涨 0.96%。成交额 982.65 亿港元，只比 10 月 5 日多 1.63 亿港元。成交额大于 5000 万港元且涨幅不低于 5% 的有 14 只。181 只高成交股票里 125 只上涨。</li>
+<li>港股最强的一条是创新药、疫苗、CRO 和 CXO。康希诺、百奥赛图、再鼎医药、金斯瑞、晶泰控股、昭衍新药在 5% 名单里，药明生物、中国生物制药、康方生物、英矽智能涨 4% 左右。智谱成交 25.05 亿港元，是另一条，20 日价格仍下跌。</li>
+<li>近 20 个港股交易日、在高成交股票里涨幅不低于 20% 的有 9 只。当天仍在跌的是中环新能源和联想控股。京信通信 20 日涨 57.6%，当天只涨 1.71%。</li>
+<li>美股用 10 月 5 日收盘。道指涨 0.18%，标普 500 涨 0.66%，纳指涨 1.05%。涨幅大于 10%、估算市值大于 10 亿美元、成交额大于 5000 万美元的有 16 只。近 20 个交易日涨幅大于 30% 的有 40 只。</li>
+<li>写这篇时，10 月 6 日美股现金市场尚未收盘。10 月 6 日的盘中价不进入候选名单，也不改写 10 月 5 日的收盘。</li>
+</ol>
+<p>主要风险：</p>
+<ul>
+<li>休市跳空。A 股 10 月 1 日至 7 日没有交易，10 月 8 日才开盘。节前最后一天的持仓，要面对已经交易四天的港股和已经收盘的 10 月 5 日美股，中间没有连续竞价。</li>
+<li>港股通关闭。南向资金 10 月 1 日至 7 日不能买卖港股。恒指只涨 1.00%，成交额停在 980 亿港元附近，和 9 月 30 日的 1871.58 亿港元不是同一套流动性。10 月 8 日南向恢复后，价格可能和 10 月 6 日的本地收盘不一致。</li>
+<li>医药涨幅不完全是公司新合同。ESMO 还没召开，小摩是研报。金斯瑞的 19% 和 11.88% 来自财联社转述，不是这次核对过的底档。维亚生物涨 23.31%、亚盛医药涨 9.77%，成交额都不到 5000 万港元。百奥赛图午后稿自己写不是突发利好。</li>
+<li>智谱的当天上涨落在 20 日仍跌 29.7% 的位置上。Amazon Bedrock 的分成和高盛的 32 亿美元 ARR 都没有打开原文。25.05 亿港元成交是假期本地市场里很大的一笔，承接方里没有南向。</li>
+<li>俊知集团的 4.55 亿元收购是智通所说的“近日”，通告没有打开。三环集团的上涨被每经放在三星电机的合同旁边，合同主体不是三环。极兔的回购股数来自智通，通告没有打开。奇瑞的销量是早盘稿，早盘价不是收盘。</li>
+<li>美股两笔收购都还没有交割。PTC 收盘 192.26 美元，低于 205 美元。RXO 收盘 28.65 美元，低于隐含对价 30.25 美元，收购方 C.H. Robinson 当天跌 10.85%。Vaxcyte 收盘 73.82 美元，远低于最高 90.75 美元，许可申请写在 2028 年上半年。</li>
+<li>巴西资产的上涨对应首轮选举，不是决选。The Motley Fool 写的 47% 和 45.1% 还要到 10 月 25 日再投一次。Nu 的 20 日涨幅仍是负的。Arcos Dorados 的成交额只比 5000 万美元多出约 780 万美元。</li>
+<li>20 日强势集中在筛选器标成科技的 17 只和医疗保健的 10 只。CEVA 的估算市值只比 10 亿美元多出约 300 万美元，门槛很近。10 月 6 日美股尚未收盘，任何把当天盘中涨跌写成收盘的数字，都不进入这份复盘。</li>
+</ul>
+<p>数据来源：上交所 9 月 17 日休市公告、港交所 2026 年证券假期通告、港交所互联互通 2026 年交易日历、腾讯行情、腾讯日线、新浪港股行情、智通财经 10 月 6 日收评、财联社 10 月 6 日电、每日经济新闻 10 月 6 日稿、港股解码 10 月 6 日稿、真灼财经 10 月 6 日早盘稿、长桥转载的奇瑞早盘稿、诺贝尔奖官网、财联社关于金斯瑞与中眸医疗的稿、雅虎日线、纳斯达克股票筛选器、PTC 与施耐德 10 月 5 日联合公告、Vaxcyte 10 月 5 日 8-K 及新闻稿、C.H. Robinson 10 月 5 日公告、The Motley Fool 与雅虎 10 月 5 日巴西选举稿、苯辛那 10 月 5 日个股综述。</p>
+<p>仅供研究备忘，不构成投资建议</p>
+  </article>
+  <div class="footer-note">Stockana 移动端投研看板 · 仅供研究备忘，不构成投资建议</div>
+</main>
+</body>
+</html>
