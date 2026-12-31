@@ -1,0 +1,12 @@
+{
+  "latest_issue": 1,
+  "snapshots": [
+    {
+      "issue": 1,
+      "date": "2026-12-31",
+      "snapshot_path": "output/macro_scout/snapshots/2026-12-31.json",
+      "report_md": "output/macro_scout/reports/macro_scout_2026-12-31.md",
+      "page_url": "https://guangfu7540-arch.github.io/stockana/macro/macro_scout_2026-12-31.html"
+    }
+  ]
+}

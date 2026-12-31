@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>景气侦查 第 1 期（2026-12-31 基线）</title>
+<style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --code-bg: #f1f5f9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --card: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --code-bg: #1e293b;
+  }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 14px 48px;
+}
+.article {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.date-tag {
+  color: var(--muted);
+  font-size: 13px;
+}
+h1 { font-size: 22px; line-height: 1.35; margin: 4px 0 14px; letter-spacing: -0.01em; }
+h2 { font-size: 18px; line-height: 1.4; margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+h3 { font-size: 16px; line-height: 1.4; margin: 16px 0 8px; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 5px 0; }
+blockquote {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--code-bg);
+  border-radius: 0 8px 8px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+code {
+  background: var(--code-bg);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 420px;
+}
+th, td {
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th {
+  background: var(--code-bg);
+  font-weight: 600;
+  white-space: nowrap;
+}
+tr:last-child td { border-bottom: none; }
+hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+.footer-note {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+.tab-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.tab-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+.card-list { display: flex; flex-direction: column; gap: 10px; }
+.item-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.item-title { font-size: 16px; font-weight: 600; margin: 4px 0 4px; }
+.item-snippet { font-size: 13px; color: var(--muted); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="../index.html">← 全部报告</a>
+  <span class="date-tag">景气侦查 · 2026-12-31</span>
+</header>
+<main class="container">
+  <article class="article">
+    <div class="meta-row">
+      <span class="badge" style="color:#d97706;background:#fffbeb;">景气侦查</span>
+      <span class="date-tag">2026-12-31</span>
+    </div>
+    <h1>景气侦查 第 1 期（2026-12-31 基线）</h1>
+<blockquote>分析日期：2026-12-31（北京日期）｜状态：首次建立跟踪基线（后续每周五将逐一核对本期全部标的的价格与逻辑兑现情况，明确给出维持 / 升级 / 降级 / 移出，绝不默默换股）。</blockquote>
+<h2>一、宏观与流动性制度（Regime）</h2>
+<ul>
+<li><strong>核心判断</strong>：<strong>海外紧信用偏鹰 + 国内景气弱修复 + 主题哑铃切换</strong>。</li>
+<li><strong>关键事实</strong>：</li>
+<li><strong>海外</strong>：美联储 12 月会议纪要释放鹰派信号，美债收益率维持高位，标普 500 与纳指在 12 月 30 日录得三连跌；但地缘与关税政策（美国宣布自 2027 年 1 月 1 日起对精炼铜进口加征 15% 关税）及高阶 AI 网络安全事件正制造强结构性行情。</li>
+<li><strong>中国内地与香港</strong>：中国官方制造业与非制造业 PMI 回升带动年末风险偏好修复，12 月 31 日 A 股普涨收官（沪指重上 3,610 点、成交 1.32 万亿），港股半日市三大指数小幅收红，资金从下半年极度拥挤的银行红利向科技安全与资源品轮动。</li>
+</ul>
+<h2>二、超配板块（四层漏斗筛选）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>板块</th>
+<th>覆盖市场</th>
+<th>景气核心逻辑</th>
+<th>逻辑证伪条件</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>AI 原生网络安全与数据安全</strong></td>
+<td>美股 / A 股</td>
+<td>海内外大模型与核心系统遭高阶 AI 攻击频发，安全支出由被动合规转向刚性防御升级</td>
+<td>龙头季度 Net New ARR 跌破 20%，或政企安全招标持续低于预期</td>
+</tr>
+<tr>
+<td><strong>铜与战略工业金属</strong></td>
+<td>美股 / 港股 / A 股</td>
+<td>美国 2027 年精炼铜进口加征 15% 关税叠加全球供给资本开支偏紧，强化铜矿盈利弹性</td>
+<td>精炼铜关税大幅豁免/撤回，或全球制造业 PMI 连续跌破荣枯线</td>
+</tr>
+<tr>
+<td><strong>高股息低波动红利（底仓）</strong></td>
+<td>港股 / A 股</td>
+<td>利率高位与高波动环境下，12%–16% 低波公用事业/电信运营商提供组合防回撤压舱石</td>
+<td>无风险利率剧烈上行或核心标的派息率明显下调</td>
+</tr>
+</tbody></table></div>
+<h2>三、核心跟踪标的（美 / 港 / A 全覆盖）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>稳定 ID</th>
+<th>市场</th>
+<th>代码</th>
+<th>名称</th>
+<th>所属板块</th>
+<th>最新现价（2026-12-31）</th>
+<th>状态</th>
+<th>下一验证催化</th>
+</tr></thead><tbody>
+<tr>
+<td><code>us-crwd</code></td>
+<td>美股</td>
+<td>CRWD</td>
+<td>CrowdStrike</td>
+<td>AI 网络安全</td>
+<td>275.10 USD</td>
+<td>首次纳入</td>
+<td>下季 Net New ARR 与 AI 模块渗透率</td>
+</tr>
+<tr>
+<td><code>us-fcx</code></td>
+<td>美股</td>
+<td>FCX</td>
+<td>Freeport-McMoRan</td>
+<td>铜与战略金属</td>
+<td>56.94 USD</td>
+<td>首次纳入</td>
+<td>2027 年 1 月关税生效后北美铜现货升水</td>
+</tr>
+<tr>
+<td><code>hk-02899</code></td>
+<td>港股</td>
+<td>02899</td>
+<td>紫金矿业</td>
+<td>铜与战略金属</td>
+<td>26.46 HKD</td>
+<td>首次纳入</td>
+<td>2026 年报铜金产量兑现与 2027 指引</td>
+</tr>
+<tr>
+<td><code>hk-00941</code></td>
+<td>港股</td>
+<td>00941</td>
+<td>中国移动</td>
+<td>低波红利底仓</td>
+<td>80.30 HKD</td>
+<td>首次纳入</td>
+<td>年度派息率与资本开支下降兑现</td>
+</tr>
+<tr>
+<td><code>a-000938</code></td>
+<td>A 股</td>
+<td>000938</td>
+<td>紫光股份</td>
+<td>AI 网络安全</td>
+<td>27.90 CNY</td>
+<td>首次纳入</td>
+<td>2026 年报扣非净利率与服务器毛利结构</td>
+</tr>
+<tr>
+<td><code>a-600900</code></td>
+<td>A 股</td>
+<td>600900</td>
+<td>长江电力</td>
+<td>低波红利底仓</td>
+<td>31.17 CNY</td>
+<td>首次纳入</td>
+<td>季度发电量与年度分红预案</td>
+</tr>
+</tbody></table></div>
+<h2>四、下次复查点与风险提示</h2>
+<ul>
+<li><strong>下次例行复查日</strong>：<strong>2027-01-08（下周五）</strong>（注：2027-01-01 元旦休市，首个完整交易周复查落在 1 月 8 日）。</li>
+<li><strong>重点核查项</strong>：元旦后首个交易周观察精炼铜关税落地后的现货与期货价格反应、网络安全板块在节后是否出现获利盘分化，以及 A 股成交额能否维持 1.3 万亿元上方。</li>
+</ul>
+<hr>
+<p>本报告是研究观察，不构成投资建议。</p>
+  </article>
+  <div class="footer-note">Stockana 移动端投研看板 · 仅供研究备忘，不构成投资建议</div>
+</main>
+</body>
+</html>
