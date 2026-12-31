@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>个股深度分析：CrowdStrike（CRWD · 美股）</title>
+<style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --code-bg: #f1f5f9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --card: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --code-bg: #1e293b;
+  }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 14px 48px;
+}
+.article {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.date-tag {
+  color: var(--muted);
+  font-size: 13px;
+}
+h1 { font-size: 22px; line-height: 1.35; margin: 4px 0 14px; letter-spacing: -0.01em; }
+h2 { font-size: 18px; line-height: 1.4; margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+h3 { font-size: 16px; line-height: 1.4; margin: 16px 0 8px; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 5px 0; }
+blockquote {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--code-bg);
+  border-radius: 0 8px 8px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+code {
+  background: var(--code-bg);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 420px;
+}
+th, td {
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th {
+  background: var(--code-bg);
+  font-weight: 600;
+  white-space: nowrap;
+}
+tr:last-child td { border-bottom: none; }
+hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+.footer-note {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+.tab-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.tab-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+.card-list { display: flex; flex-direction: column; gap: 10px; }
+.item-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.item-title { font-size: 16px; font-weight: 600; margin: 4px 0 4px; }
+.item-snippet { font-size: 13px; color: var(--muted); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="../index.html">← 全部报告</a>
+  <span class="date-tag">个股分析 · 2026-12-31</span>
+</header>
+<main class="container">
+  <article class="article">
+    <div class="meta-row">
+      <span class="badge" style="color:#7c3aed;background:#f5f3ff;">个股分析</span>
+      <span class="date-tag">2026-12-31</span>
+    </div>
+    <h1>个股深度分析：CrowdStrike（CRWD · 美股）</h1>
+<blockquote>分析日期：2026-12-31｜现价：<strong>275.10 USD</strong>｜报告期：FY2026（及最新季报）<br>说明：当日早间「每日全球金融要闻」（<code>output/brief/2026-12-31/brief.md</code>）缺失，已在分析中实时补充公开宏观催化；封面汇总值按 <code>个股分析模板.xlsx</code> 公式逻辑核算，完整工作簿已存档至 <code>output/stocks/CRWD-20261231.xlsx</code>。</blockquote>
+<h2>一、封面核心结论</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>项目</th>
+<th>结论</th>
+</tr></thead><tbody>
+<tr>
+<td>一句话论点</td>
+<td>全球云原生网络安全龙头，FY2026营收约48亿美元、FCF达12.4亿美元，AI攻击威胁升级强化长期需求，但估值与波动率均偏高需控仓等待回踩。</td>
+</tr>
+<tr>
+<td>初筛闸门</td>
+<td><strong>通过（5/5）</strong></td>
+</tr>
+<tr>
+<td>内在价值 / 近 1-3 月方向 / 动作</td>
+<td><strong>贵</strong> / <strong>偏多</strong> / <strong>观察</strong></td>
+</tr>
+<tr>
+<td>财报可信度 / 研究置信度</td>
+<td>A / 中</td>
+</tr>
+<tr>
+<td>三情景估值区间（Bear ~ Bull）</td>
+<td><strong>192.00 ~ 374.00 USD</strong>（Base：278.40）</td>
+</tr>
+<tr>
+<td>概率加权期望价 vs 现价</td>
+<td><strong>280.70 USD（+2.0%）</strong></td>
+</tr>
+<tr>
+<td>F / Z / M 评分状态</td>
+<td>F：强现金流（FY2026 FCF $1.24B，资产负债表细项待补）；Z：安全区预期（细项待10-K核对）；M：低风险预期（细项待10-K核对）</td>
+</tr>
+<tr>
+<td>建议单票仓位上限（按模板风险预算 0.5% / 证伪跌幅 20%）</td>
+<td><strong>2.50%</strong>（流动性充足，20日日均成交额约 2,538,924,146 USD）</td>
+</tr>
+<tr>
+<td>最大风险</td>
+<td>高估值倍数叠加60日年化波动率达67.6%，若净新增ARR增速放缓或再发重大宕机事故，估值面临剧烈压缩。</td>
+</tr>
+</tbody></table></div>
+<h2>二、初筛核验（5 项全通过）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>序号</th>
+<th>检查项</th>
+<th>结论</th>
+<th>核验依据</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>商业模式清晰度</td>
+<td>是</td>
+<td>Falcon云原生统一安全平台，SaaS订阅收费，多模块交叉销售，毛利与现金流转化优秀。</td>
+</tr>
+<tr>
+<td>2</td>
+<td>大股东与治理</td>
+<td>是</td>
+<td>创始人管理团队持股并聚焦平台化扩张，治理透明。</td>
+</tr>
+<tr>
+<td>3</td>
+<td>盈利与现金流质量</td>
+<td>是</td>
+<td>FY2026营收约47.9-48.1亿美元，自由现金流12.4亿美元(+16.2%)，现金创造能力强。</td>
+</tr>
+<tr>
+<td>4</td>
+<td>财务杠杆可承受度</td>
+<td>是</td>
+<td>净现金充裕，无偿债压力。</td>
+</tr>
+<tr>
+<td>5</td>
+<td>扣非主业利润</td>
+<td>是</td>
+<td>核心订阅收入高增速(约29% YoY)驱动主业盈利与现金流。</td>
+</tr>
+</tbody></table></div>
+<h2>三、近期公开业绩与催化事实</h2>
+<ul>
+<li><strong>最新财报与行情</strong>：2026年12月下旬受海内外多起AI网络攻击事件催化，美股网络安全板块领涨；华尔街多家投行(Jefferies/Wedbush/Mizuho)上调CRWD目标价至300美元附近，截至2026-12-31股价275.10美元、近10日+17.0%。</li>
+<li><strong>与当日复盘关联</strong>：引用今日收盘复盘：美股12-30整体受鹰派纪要压制三连跌，但网络安全逆势领涨，CRWD为近20日核心强势标的；当日早间全球金融要闻缺失，已实时补充12月全球资安事件背景。</li>
+</ul>
+<h2>四、护城河与三情景估值</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>情景</th>
+<th>概率</th>
+<th>假设核心每股指标</th>
+<th>目标倍数</th>
+<th>隐含价格（USD）</th>
+<th>距现价</th>
+</tr></thead><tbody>
+<tr>
+<td>Bear</td>
+<td>25%</td>
+<td>4.80</td>
+<td>40.0x</td>
+<td>192.00</td>
+<td>-30.2%</td>
+</tr>
+<tr>
+<td>Base</td>
+<td>50%</td>
+<td>5.80</td>
+<td>48.0x</td>
+<td>278.40</td>
+<td>+1.2%</td>
+</tr>
+<tr>
+<td>Bull</td>
+<td>25%</td>
+<td>6.80</td>
+<td>55.0x</td>
+<td>374.00</td>
+<td>+36.0%</td>
+</tr>
+</tbody></table></div>
+<h2>五、Pre-mortem 失败预演与监控信号</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>#</th>
+<th>一年后可能失败的原因</th>
+<th>当前证据</th>
+<th>监控指标</th>
+<th>触发动作</th>
+<th>强度</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>高估值久期对利率高度敏感</td>
+<td>美联储12月会议纪要偏鹰派，60日波动率67.6%</td>
+<td>10年期美债收益率与EV/Sales分位</td>
+<td>估值倍数过高时不追涨，严控仓位</td>
+<td>高</td>
+</tr>
+<tr>
+<td>2</td>
+<td>净新增ARR放缓或微软/PANW低价捆绑竞争</td>
+<td>平台化竞争加剧</td>
+<td>季度Net New ARR与模块渗透率</td>
+<td>ARR增速连续两季低于20%则下调评级</td>
+<td>高</td>
+</tr>
+<tr>
+<td>3</td>
+<td>短线连涨17%后的事件兑现回撤</td>
+<td>近10日涨幅+17.0%，受12月安全危机事件催化</td>
+<td>换手率与财报指引兑现度</td>
+<td>等待回调至240-255美元区间再评估</td>
+<td>中</td>
+</tr>
+</tbody></table></div>
+<hr>
+<p>仅供研究备忘，不构成投资建议。</p>
+  </article>
+  <div class="footer-note">Stockana 移动端投研看板 · 仅供研究备忘，不构成投资建议</div>
+</main>
+</body>
+</html>

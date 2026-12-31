@@ -1,0 +1,20 @@
+[
+  {
+    "code": "000938",
+    "name": "紫光股份",
+    "market": "A股",
+    "action": "观察"
+  },
+  {
+    "code": "02899",
+    "name": "紫金矿业",
+    "market": "港股",
+    "action": "等待"
+  },
+  {
+    "code": "CRWD",
+    "name": "CrowdStrike",
+    "market": "美股",
+    "action": "观察"
+  }
+]
