@@ -1,5 +1,5 @@
 {
-  "latest_issue": 2,
+  "latest_issue": 3,
   "snapshots": [
     {
       "issue": 1,
@@ -14,6 +14,13 @@
       "snapshot_path": "output/macro_scout/snapshots/2027-01-01.json",
       "report_md": "output/macro_scout/reports/macro_scout_2027-01-01.md",
       "page_url": "https://guangfu7540-arch.github.io/stockana/macro/macro_scout_2027-01-01.html"
+    },
+    {
+      "issue": 3,
+      "date": "2027-01-02",
+      "snapshot_path": "output/macro_scout/snapshots/2027-01-02.json",
+      "report_md": "output/macro_scout/reports/macro_scout_2027-01-02.md",
+      "page_url": "https://guangfu7540-arch.github.io/stockana/macro/macro_scout_2027-01-02.html"
     }
   ]
 }
