@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>景气侦查 第 2 期（2027-01-01）</title>
+<style>
+:root {
+  --bg: #f8fafc; --card: #ffffff; --text: #0f172a;
+  --muted: #64748b; --border: #e2e8f0; --accent: #2563eb; --code-bg: #f1f5f9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120; --card: #111827; --text: #f1f5f9;
+    --muted: #94a3b8; --border: #1e293b; --accent: #60a5fa; --code-bg: #1e293b;
+  }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+  font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+}
+.topbar {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 15px; }
+.container { max-width: 760px; margin: 0 auto; padding: 16px 14px 48px; }
+.article {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 20px 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04);
+}
+.meta-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.date-tag { color: var(--muted); font-size: 13px; }
+h1 { font-size: 22px; line-height: 1.35; margin: 4px 0 14px; letter-spacing: -0.01em; }
+h2 { font-size: 18px; line-height: 1.4; margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+h3 { font-size: 16px; line-height: 1.4; margin: 16px 0 8px; }
+p { margin: 8px 0; }
+ul, ol { margin: 8px 0; padding-left: 20px; }
+li { margin: 5px 0; }
+blockquote {
+  margin: 12px 0; padding: 10px 12px; border-left: 3px solid var(--accent);
+  background: var(--code-bg); border-radius: 0 8px 8px 0; color: var(--muted); font-size: 14px;
+}
+code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: .9em; font-family: ui-monospace, Menlo, monospace; }
+.table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 12px 0; border: 1px solid var(--border); border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 420px; }
+th, td { padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { background: var(--code-bg); font-weight: 600; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+.footer-note { margin-top: 18px; text-align: center; color: var(--muted); font-size: 12px; }
+.tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 12px; }
+.tab-btn {
+  border: 1px solid var(--border); background: var(--card); color: var(--text);
+  padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 500; cursor: pointer; white-space: nowrap;
+}
+.tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.card-list { display: flex; flex-direction: column; gap: 10px; }
+.item-card { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+.item-title { font-size: 16px; font-weight: 600; margin: 4px 0; }
+.item-snippet { font-size: 13px; color: var(--muted); margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="../index.html">← 全部报告</a>
+  <span class="date-tag">景气侦查 · 2027-01-01</span>
+</header>
+<main class="container">
+  <article class="article">
+    <div class="meta-row">
+      <span class="badge" style="color:#d97706;background:#fffbeb;">景气侦查</span>
+      <span class="date-tag">2027-01-01</span>
+    </div>
+    <h1>景气侦查 第 2 期（2027-01-01）</h1>
+<blockquote>分析日期：2027-01-01（北京日期，周五｜元旦休市）｜对比基线：第 1 期（<code>2026-12-31</code>）<br><strong>行情口径说明</strong>：今日（2027-01-01）美股、港股、A 股三地均为元旦休市，无盘中新增成交。第 1 期报告成稿于 12-31 北京时间晚间，当时美股 12-31 常规交易尚未收盘，本期按 <strong>2026-12-31 三地最终正式收盘价</strong> 全部重核，并补齐重要财报、并购与宏观变动。</blockquote>
+<h2>一、上期组合逐一复核（零静默换股）</h2>
+<p>第 1 期全部 <strong>3 个超配板块、6 只核心标的</strong> 逐一核验如下（保留稳定 ID，无任何默默替换）：</p>
+<div class="table-wrap"><table><thead><tr>
+<th>稳定 ID</th>
+<th>标的（市场/代码）</th>
+<th>第 1 期口径价</th>
+<th>最新收盘价（2026-12-31）</th>
+<th>较基线变化</th>
+<th>动作</th>
+<th>核心核验与事件兑现结论</th>
+</tr></thead><tbody>
+<tr>
+<td><code>us-crwd</code></td>
+<td>CrowdStrike（US/CRWD）</td>
+<td>275.10 USD</td>
+<td><strong>269.57 USD</strong></td>
+<td>-2.01%（较 12-30 收 272.10 为 -0.93%）</td>
+<td><strong>维持</strong></td>
+<td>怀俄明/弗吉尼亚等多州 AI 攻击紧急状态与 Google 代码被盗事件强化需求；FY27 Q3 Net New ARR 创纪录 4.192 亿美元（+58%）。<strong>补记重大变量</strong>：11-23 宣布约 439 亿美元全股票收购 Zscaler（待审批，存稀释与监管风险）。叠高利率与 60% IV，维持观察不追高。</td>
+</tr>
+<tr>
+<td><code>us-fcx</code></td>
+<td>Freeport-McMoRan（US/FCX）</td>
+<td>56.94 USD</td>
+<td><strong>56.30 USD</strong></td>
+<td>-1.12%（较 12-30 收 50.03 <strong>+12.53%</strong>）</td>
+<td><strong>升级</strong></td>
+<td><strong>核心催化正式兑现</strong>：美国 232 条款精炼铜 15% 进口关税今日（1-1）生效，2028 年升至 30%，FCX 领涨标普 500。富国银行 12-14 降级与董事长 12-15 减持意向备案均早于关税公告；高盛/Jefferies 维持看多。升级为核心超配，短线单日大涨后等节后升水确认再评估。</td>
+</tr>
+<tr>
+<td><code>hk-02899</code></td>
+<td>紫金矿业（HK/02899）</td>
+<td>26.46 HKD</td>
+<td><strong>26.46 HKD</strong></td>
+<td>0.00%（12-31 半日市 <strong>+6.87%</strong>）</td>
+<td><strong>升级</strong></td>
+<td>12-31 获南向资金净买入 <strong>9.15 亿港元</strong>（对应 A 股 601899 收 27.05 元/+8.90%）。2026Q1-Q3 归母净利 575.26 亿元（+51.93%）、扣非 +63.63%，铜关税+地缘黄金避险双击，H 股 PE 约 8.7x 安全边际充足，升级为核心超配优选。</td>
+</tr>
+<tr>
+<td><code>hk-00941</code></td>
+<td>中国移动（HK/00941）</td>
+<td>80.30 HKD</td>
+<td><strong>80.30 HKD</strong></td>
+<td>0.00%（TTM 股息率约 6.68%）</td>
+<td><strong>降级</strong></td>
+<td><strong>重要基本面预警</strong>：2026Q3 营收 2,422.6 亿元（-3.44% YoY）、通信服务收入 -5.1%（受增值税税率 6%→9% 及 ARPU 下滑拖累）、归母净利 272.6 亿元（-12.58% YoY）均低于预期；10Y 美债升至 5.21% 压缩港股股息利差，红利 ETF 小幅净赎回。暂未下调派息率，降级为谨慎维持/观察。</td>
+</tr>
+<tr>
+<td><code>a-000938</code></td>
+<td>紫光股份（A/000938）</td>
+<td>27.90 CNY</td>
+<td><strong>27.90 CNY</strong></td>
+<td>0.00%（12-31 涨停 <strong>+10.02%</strong>）</td>
+<td><strong>维持</strong></td>
+<td>龙虎榜机构净买 2.46 亿元、北向净买 1.01 亿元；本周计算机行业主力净流入 167.65 亿居首。2026Q1-Q3 营收破千亿（+32.12%）、净利 27.73 亿元（+97.53%），逻辑未证伪。但涨停后筹码拥挤且服务器低毛利结构待年报检验，维持观察不追高。</td>
+</tr>
+<tr>
+<td><code>a-600900</code></td>
+<td>长江电力（A/600900）</td>
+<td>31.17 CNY</td>
+<td><strong>31.17 CNY</strong></td>
+<td>0.00%（12-31 收 <strong>-0.70%</strong>）</td>
+<td><strong>维持</strong></td>
+<td>2026Q1-Q3 因来水偏枯致发电量 -4.28%、归母净利 263.44 亿元（-6.56%），主力连续 5 日净流出（30.12 亿成交）。但三峡已完成年度蓄水任务、财务费用优化，股息率约 3.45% 仍属 A 股低波底仓压舱石，维持观察。</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>本期汇总动作</strong>：升级 <strong>2 只</strong>（<code>us-fcx</code>、<code>hk-02899</code>），维持 <strong>3 只</strong>（<code>us-crwd</code>、<code>a-000938</code>、<code>a-600900</code>），降级 <strong>1 只</strong>（<code>hk-00941</code>），移出 <strong>0 只</strong>，新增核心标的 <strong>0 只</strong>（元旦休市期间不追高增仓，保持跟踪纪律）。</li>
+</ul>
+<h2>二、宏观与流动性制度（Regime）</h2>
+<ul>
+<li><strong>核心判断</strong>：<strong>海外「高利率（5.21%）+ 伊朗地缘油价冲击 + 232 铜关税生效」三重紧约束，叠加国内官方制造业 PMI 连续三月收缩（49.5）但非制造业重返荣枯线（50.0）</strong>；组合维持「AI 原生安全 + 铜关税/资源供给约束 + 低波红利底仓」哑铃结构，并增设油气与黄金地缘对冲观察哨。</li>
+<li><strong>关键数据与跨市场核验</strong>：</li>
+<li><strong>美债与美联储</strong>：2026-12-31 美国财政部平价收益率曲线显示 <strong>10 年期美债收益率跳升至 5.21%</strong>（前日 5.06%，全年 +103 bps，创 1999 年以来年末新高），2 年期 4.98%、30 年期 5.59%。12 月美联储会议纪要偏鹰（部分委员认为 12 月加息 50 bps 亦有依据，强化 2027 年再加息预期并提示 AI 支出回落风险），11 月核心 PCE 同比 3.4%。</li>
+<li><strong>地缘与能源大宗</strong>：因媒体报道白宫正评估对伊朗发动新一轮打击，12-31 <strong>布伦特原油（3 月）暴涨 +7.13% 结算于 90.33 美元/桶</strong>（2026 全年 +48.4%），<strong>WTI 原油涨 +5.91% 至 80.87 美元/桶</strong>（全年 +40.8%）；黄金升至约 <strong>3,586.20 美元/盎司（+1.49%）</strong>。</li>
+<li><strong>铜关税落地</strong>：232 条款对<strong>精炼铜及铜合金加征 15% 从价关税已于 2027-01-01 00:01（华盛顿时间）生效</strong>，2028-01-01 升至 30%（矿石与精矿豁免，商务部未来数周将拟定铜衍生品清单）。12-31 <strong>COMEX 3 月期铜盘中最高涨 18.6% 至 6.4965 美元/磅，结算 6.0310 美元/磅（+10.06%）</strong>；LME 3 月期铜盘中涨约 9% 至 13,088 美元/吨；沪铜主力盘中触及 9% 涨停后回落至 98,770 元/吨。此外盘后白宫发布公告拟将加拿大产汽车关税从 25% 提至 35%（生效日未定）。</li>
+<li><strong>美股表现</strong>：2026-12-31 四连跌收官，标普 500 收报 <strong>7,265.61（-0.90%，全年 +6.14%）</strong>，纳指 <strong>24,493.17（-0.96%）</strong>，道指 <strong>49,520.78（-0.88%）</strong>，VIX 升至 <strong>17.69（+5.17%）</strong>；标普 11 大行业中<strong>仅能源板块收红（+0.31%）</strong>。</li>
+<li><strong>中国内地与香港（修正第 1 期 PMI 表述）</strong>：国家统计局 12-31 公布的 <strong>12 月官方制造业 PMI 为 49.5</strong>（前值 49.4，虽微升但<strong>连续第 3 个月低于荣枯线</strong>；生产子项 51.2 偏强，但新订单与新出口订单走弱、从业人员回落，高技术与装备制造优于重工业）；<strong>非制造业 PMI 回升至 50.0</strong>（前值 49.7），综合 PMI 50.4。消费品以旧换新补贴政策延续至 2027 年。A 股收官日沪指 <strong>3,610.97（+0.76%）</strong>、成交约 <strong>1.32 万亿元</strong>；港股恒指 <strong>22,773.48（+0.22%，全年 -11.15%）</strong>、恒生科技 <strong>3,528.55（+0.09%，全年 -36.03%）</strong>。</li>
+</ul>
+<h2>三、景气行业与战术观察（四层漏斗第 2 层）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>板块 / 方向</th>
+<th>定位</th>
+<th>覆盖市场</th>
+<th>景气核心逻辑</th>
+<th>逻辑证伪条件</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>铜与战略工业金属</strong></td>
+<td><strong>超配（本周上调）</strong></td>
+<td>美 / 港 / A</td>
+<td>15% 精炼铜关税生效 + 2028 年 30% 阶梯路径，驱动美国本土囤铜、COMEX-LME 价差重阔与铜金避险共振</td>
+<td>关税大幅豁免/撤回，全球/中国制造业 PMI 持续收缩引发需求失速，或 COMEX 期铜跌破 5.2 美元/磅</td>
+</tr>
+<tr>
+<td><strong>AI 原生网络安全与数据安全</strong></td>
+<td><strong>超配</strong></td>
+<td>美 / A</td>
+<td>美多州 AI 攻击紧急状态+大厂安全事件倒逼刚性预算；CRWD Q3 Net New ARR 创纪录 +58%，A 股计算机单周净流入 167.65 亿居首</td>
+<td>头部厂商季度 Net New ARR 连续两季低于 20%、Zscaler 并购遇监管否决，或政企招标持续走弱</td>
+</tr>
+<tr>
+<td><strong>高股息低波动红利（底仓）</strong></td>
+<td><strong>标配防御（内部收敛）</strong></td>
+<td>港 / A</td>
+<td>10Y 美债 5.21% 与地缘升温下仍需现金流压舱石，但需剔除盈利受税改/基本面压制致股息缓冲变薄的品种</td>
+<td>无风险利率继续急升进一步挤压利差，或核心标的年度派息率/每股分红下调</td>
+</tr>
+<tr>
+<td><strong>能源油气与黄金（战术观察哨）</strong></td>
+<td><strong>观察未入池</strong></td>
+<td>美 / 港 / A</td>
+<td>布油暴涨至 90.33 美元、标普能源成为 12-31 唯一收涨板块，黄金 3,586 美元受益滞胀与避险；待元旦后伊朗局势明朗再评估是否正式纳入代表标的</td>
+<td>美伊达成缓和协议或地缘溢价迅速回吐，布油跌回 80 美元下方</td>
+</tr>
+</tbody></table></div>
+<h2>四、核心标的池与下一验证催化（四层漏斗第 3 层）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>稳定 ID</th>
+<th>市场</th>
+<th>代码</th>
+<th>名称</th>
+<th>板块</th>
+<th>最新收盘价（2026-12-31）</th>
+<th>动作评级</th>
+<th>下一关键催化</th>
+</tr></thead><tbody>
+<tr>
+<td><code>us-fcx</code></td>
+<td>美股</td>
+<td>FCX</td>
+<td>Freeport-McMoRan</td>
+<td>铜与战略金属</td>
+<td>56.30 USD</td>
+<td><strong>升级（核心超配）</strong></td>
+<td>关税生效首周 COMEX-LME 升水、商务部衍生品清单、1 月下旬 Q4 财报</td>
+</tr>
+<tr>
+<td><code>hk-02899</code></td>
+<td>港股</td>
+<td>02899</td>
+<td>紫金矿业</td>
+<td>铜与战略金属</td>
+<td>26.46 HKD</td>
+<td><strong>升级（核心超配）</strong></td>
+<td>2026 年报产量兑现、2027 产量指引与节后南向资金流向</td>
+</tr>
+<tr>
+<td><code>us-crwd</code></td>
+<td>美股</td>
+<td>CRWD</td>
+<td>CrowdStrike</td>
+<td>AI 网络安全</td>
+<td>269.57 USD</td>
+<td><strong>维持（观察）</strong></td>
+<td>2027 年 3 月初 FY27 Q4 财报（指引营收 16.38-16.44 亿）与 Zscaler 并购进展</td>
+</tr>
+<tr>
+<td><code>a-000938</code></td>
+<td>A 股</td>
+<td>000938</td>
+<td>紫光股份</td>
+<td>AI 网络安全</td>
+<td>27.90 CNY</td>
+<td><strong>维持（观察）</strong></td>
+<td>节后 24-25 元回踩承接、两市量能能否稳守 1.3 万亿、年报毛利率</td>
+</tr>
+<tr>
+<td><code>a-600900</code></td>
+<td>A 股</td>
+<td>600900</td>
+<td>长江电力</td>
+<td>低波红利底仓</td>
+<td>31.17 CNY</td>
+<td><strong>维持（底仓观察）</strong></td>
+<td>2026Q4/全年发电量公告、年度分红预案</td>
+</tr>
+<tr>
+<td><code>hk-00941</code></td>
+<td>港股</td>
+<td>00941</td>
+<td>中国移动</td>
+<td>低波红利底仓</td>
+<td>80.30 HKD</td>
+<td><strong>降级（谨慎维持）</strong></td>
+<td>2026 年报末期分红金额、派息率与 2027 ARPU/资本开支指引</td>
+</tr>
+</tbody></table></div>
+<h2>五、动作与下次复查点（四层漏斗第 4 层）</h2>
+<ul>
+<li><strong>执行纪律</strong>：当前处于「美债 5.21% + 油价 90+ 美元 + 关税落地」的高波动年初窗口，<strong>严禁在元旦后开盘脉冲日追高单日大涨逾 10% 的 FCX 与涨停的紫光股份</strong>；资源端重点等待 COMEX 升水回落后的换手承接，紫金矿业 H 股因估值优势（PE ~8.7x）与铜金对冲属性相对占优；红利端警惕中国移动增值税改与 ARPU 下滑传导，等待年报验证。</li>
+<li><strong>下次例行复查日</strong>：<strong>2027-01-10（下周日）</strong>（对应覆盖 2027 年首个完整交易周 <code>2027-01-04</code> 至 <code>2027-01-08</code> 周五美/港/A 三地收盘数据）。</li>
+<li><strong>下期核心核查项</strong>：</li>
+</ul>
+<ol>
+<li>精炼铜 15% 关税落地首周，COMEX-LME 铜价差与 FCX/紫金矿业的资金延续性；</li>
+<li>美伊地缘局势是否升级、布油能否站稳 90 美元上方及 10Y 美债 5.21% 是否继续上冲（如升级则评估正式增配能源标的）；</li>
+<li>A 股开年成交额能否维持 1.3 万亿元上方，以及紫光股份涨停后筹码消化情况；</li>
+<li>中国移动港股资金面与最新机构盈利预测调整，判断是否触及移出阈值。</li>
+</ol>
+<hr>
+<p>本报告是研究观察，不构成投资建议</p>
+  </article>
+  <div class="footer-note">Stockana 移动端投研看板 · 仅供研究备忘，不构成投资建议</div>
+</main>
+</body>
+</html>
